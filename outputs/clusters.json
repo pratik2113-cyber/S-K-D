@@ -1,0 +1,293 @@
+{
+  "features": [
+    "Programming_Skill",
+    "Projects_Completed",
+    "Certifications",
+    "Internships",
+    "Hackathons",
+    "Communication_Skills",
+    "Teamwork",
+    "Problem_Solving",
+    "CGPA"
+  ],
+  "k_range": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "inertias": [
+    331537.10451716103,
+    299678.3429913206,
+    275264.96719453624,
+    260766.10997530675,
+    248144.634165429,
+    237525.2730593539,
+    229522.9686885865,
+    222738.73779050115,
+    217431.47218972148
+  ],
+  "silhouettes": [
+    0.2256267824674177,
+    0.13972891630078083,
+    0.1396300181942301,
+    0.13181207502221845,
+    0.11945403167727502,
+    0.11942838085789367,
+    0.11379508902632851,
+    0.11078648182253069,
+    0.10206743286901873
+  ],
+  "best_k": 5,
+  "clusters": [
+    {
+      "id": 1,
+      "title": "Developing-profile group",
+      "description": "17% of students; overall below the dataset average. Lower than average in: Programming Skill, Problem Solving, Internships.",
+      "size": 8673,
+      "share": 0.17346,
+      "means": {
+        "Programming_Skill": 5.17,
+        "Projects_Completed": 5.88,
+        "Certifications": 1.45,
+        "Internships": 2.86,
+        "Hackathons": 1.69,
+        "Communication_Skills": 7.25,
+        "Teamwork": 5.91,
+        "Problem_Solving": 5.12,
+        "CGPA": 2.86
+      },
+      "z": {
+        "Programming_Skill": -1.3,
+        "Projects_Completed": -1.09,
+        "Certifications": -0.19,
+        "Internships": -1.19,
+        "Hackathons": -0.84,
+        "Communication_Skills": -0.86,
+        "Teamwork": -0.68,
+        "Problem_Solving": -1.23,
+        "CGPA": -0.84
+      },
+      "placed_rate": 0.4341058457281218
+    },
+    {
+      "id": 2,
+      "title": "Mid-range group",
+      "description": "16% of students; overall close to the dataset average. Lower than average in: Communication Skills, Internships, Projects Completed.",
+      "size": 7884,
+      "share": 0.15768,
+      "means": {
+        "Programming_Skill": 7.19,
+        "Projects_Completed": 7.33,
+        "Certifications": 1.68,
+        "Internships": 3.28,
+        "Hackathons": 3.58,
+        "Communication_Skills": 7.05,
+        "Teamwork": 6.66,
+        "Problem_Solving": 7.31,
+        "CGPA": 3.05
+      },
+      "z": {
+        "Programming_Skill": 0.04,
+        "Projects_Completed": -0.52,
+        "Certifications": -0.02,
+        "Internships": -0.77,
+        "Hackathons": 0.29,
+        "Communication_Skills": -1.0,
+        "Teamwork": -0.22,
+        "Problem_Solving": 0.08,
+        "CGPA": -0.19
+      },
+      "placed_rate": 0.7102993404363267
+    },
+    {
+      "id": 3,
+      "title": "Mid-range group",
+      "description": "22% of students; overall close to the dataset average. Higher than average in: Internships, CGPA. Lower than average in: Teamwork, Hackathons.",
+      "size": 10961,
+      "share": 0.21922,
+      "means": {
+        "Programming_Skill": 7.21,
+        "Projects_Completed": 9.25,
+        "Certifications": 1.98,
+        "Internships": 4.62,
+        "Hackathons": 1.99,
+        "Communication_Skills": 8.53,
+        "Teamwork": 5.77,
+        "Problem_Solving": 7.48,
+        "CGPA": 3.21
+      },
+      "z": {
+        "Programming_Skill": 0.05,
+        "Projects_Completed": 0.25,
+        "Certifications": 0.19,
+        "Internships": 0.56,
+        "Hackathons": -0.67,
+        "Communication_Skills": 0.07,
+        "Teamwork": -0.77,
+        "Problem_Solving": 0.18,
+        "CGPA": 0.35
+      },
+      "placed_rate": 0.8875102636620746
+    },
+    {
+      "id": 4,
+      "title": "Mid-range group",
+      "description": "20% of students; overall close to the dataset average. Higher than average in: Teamwork, Communication Skills. Lower than average in: CGPA, Problem Solving.",
+      "size": 10201,
+      "share": 0.20402,
+      "means": {
+        "Programming_Skill": 6.84,
+        "Projects_Completed": 8.75,
+        "Certifications": 1.35,
+        "Internships": 4.16,
+        "Hackathons": 3.53,
+        "Communication_Skills": 9.44,
+        "Teamwork": 8.27,
+        "Problem_Solving": 6.51,
+        "CGPA": 2.97
+      },
+      "z": {
+        "Programming_Skill": -0.2,
+        "Projects_Completed": 0.05,
+        "Certifications": -0.27,
+        "Internships": 0.11,
+        "Hackathons": 0.26,
+        "Communication_Skills": 0.72,
+        "Teamwork": 0.79,
+        "Problem_Solving": -0.4,
+        "CGPA": -0.45
+      },
+      "placed_rate": 0.8110969512792864
+    },
+    {
+      "id": 5,
+      "title": "Higher-profile group",
+      "description": "25% of students; overall above the dataset average. Higher than average in: Programming Skill, Problem Solving, Projects Completed.",
+      "size": 12281,
+      "share": 0.24562,
+      "means": {
+        "Programming_Skill": 8.67,
+        "Projects_Completed": 10.71,
+        "Certifications": 1.99,
+        "Internships": 4.79,
+        "Hackathons": 4.39,
+        "Communication_Skills": 9.25,
+        "Teamwork": 8.05,
+        "Problem_Solving": 8.83,
+        "CGPA": 3.33
+      },
+      "z": {
+        "Programming_Skill": 1.02,
+        "Projects_Completed": 0.84,
+        "Certifications": 0.2,
+        "Internships": 0.74,
+        "Hackathons": 0.78,
+        "Communication_Skills": 0.58,
+        "Teamwork": 0.65,
+        "Problem_Solving": 0.99,
+        "CGPA": 0.78
+      },
+      "placed_rate": 0.9504926308932498
+    }
+  ],
+  "hierarchical": {
+    "sample_size": 400,
+    "linkage": "ward",
+    "n_clusters": 5,
+    "agreement_with_kmeans": 0.29184941378404305,
+    "clusters": [
+      {
+        "id": 1,
+        "size": 55,
+        "means": {
+          "Programming_Skill": 5.4,
+          "Projects_Completed": 5.96,
+          "Certifications": 1.38,
+          "Internships": 2.33,
+          "Hackathons": 2.02,
+          "Communication_Skills": 7.13,
+          "Teamwork": 6.25,
+          "Problem_Solving": 5.38,
+          "CGPA": 2.78
+        }
+      },
+      {
+        "id": 2,
+        "size": 94,
+        "means": {
+          "Programming_Skill": 6.0,
+          "Projects_Completed": 6.6,
+          "Certifications": 2.09,
+          "Internships": 3.72,
+          "Hackathons": 1.82,
+          "Communication_Skills": 7.64,
+          "Teamwork": 5.73,
+          "Problem_Solving": 6.57,
+          "CGPA": 3.15
+        }
+      },
+      {
+        "id": 3,
+        "size": 103,
+        "means": {
+          "Programming_Skill": 7.14,
+          "Projects_Completed": 8.52,
+          "Certifications": 1.45,
+          "Internships": 4.07,
+          "Hackathons": 3.5,
+          "Communication_Skills": 8.95,
+          "Teamwork": 8.02,
+          "Problem_Solving": 7.05,
+          "CGPA": 3.02
+        }
+      },
+      {
+        "id": 4,
+        "size": 117,
+        "means": {
+          "Programming_Skill": 8.32,
+          "Projects_Completed": 10.64,
+          "Certifications": 2.0,
+          "Internships": 4.74,
+          "Hackathons": 3.21,
+          "Communication_Skills": 8.66,
+          "Teamwork": 6.79,
+          "Problem_Solving": 8.17,
+          "CGPA": 3.26
+        }
+      },
+      {
+        "id": 5,
+        "size": 31,
+        "means": {
+          "Programming_Skill": 8.77,
+          "Projects_Completed": 10.26,
+          "Certifications": 1.06,
+          "Internships": 4.97,
+          "Hackathons": 4.87,
+          "Communication_Skills": 9.97,
+          "Teamwork": 9.1,
+          "Problem_Solving": 9.19,
+          "CGPA": 3.39
+        }
+      }
+    ]
+  },
+  "overall_means": {
+    "Programming_Skill": 7.14,
+    "Projects_Completed": 8.62,
+    "Certifications": 1.72,
+    "Internships": 4.05,
+    "Hackathons": 3.09,
+    "Communication_Skills": 8.44,
+    "Teamwork": 7.01,
+    "Problem_Solving": 7.18,
+    "CGPA": 3.11
+  }
+}

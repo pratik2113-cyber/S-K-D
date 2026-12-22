@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}Model Comparison{% endblock %}
+{% block content %}
+<h1 class="page-title">Model Comparison</h1>
+<p class="lead">Supervised learning: four classifiers predict <strong>{{ data.target | nice }}</strong>
+  ({{ data.n_classes }} classes). Every number below was computed on a held-out test set of
+  {{ "{:,}".format(data.n_test) }} students (20% of {{ "{:,}".format(data.n_students) }}), never seen during training.</p>
+
+<section class="card">
+  <h2>Results</h2>
+  <div class="table-wrap">
+  <table class="sortable">
+    <thead><tr><th>Model</th><th data-num>Accuracy</th><th data-num>Precision (macro)</th><th data-num>Recall (macro)</th>
+      <th data-num>F1 (macro)</th><th data-num>Top-3 accuracy</th><th data-num>Training time</th></tr></thead>
+    <tbody>
+    {% for m in data.models %}
+      <tr class="{{ 'best' if m.name == data.best_model }}">
+        <td><strong>{{ m.name }}</strong>{% if m.name == data.best_model %} <span class="badge">best macro F1</span>{% endif %}</td>
+        <td>{{ m.accuracy | pct }}</td><td>{{ m.precision | pct }}</td><td>{{ m.recall | pct }}</td>
+        <td>{{ m.f1 | pct }}</td><td>{{ m.top3_accuracy | pct }}</td><td>{{ m.train_seconds }} s</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <img class="plot" src="{{ url_for('output_file', filename='model_comparison.png') }}" alt="Model comparison chart">
+  <div class="note">
+    <strong>How to judge these scores.</strong> Guessing the most common career field
+    ({{ data.baselines.majority_class.label }}) would be right {{ data.baselines.majority_class.accuracy | pct }} of the time.
+    {% if data.baselines.major_only_rule %}A simple rule that only looks at the student's <em>Major</em> already reaches
+    {{ data.baselines.major_only_rule.accuracy | pct }}.{% endif %}
+    The Random Forest importances below show how strongly Major drives the models in this dataset. Macro precision, recall and F1
+    average over all {{ data.n_classes }} career fields equally; top-3 accuracy counts a prediction as correct if the true field is one of the three most likely.
+  </div>
+</section>
+
+<section class="card">
+  <h2>Confusion matrices</h2>
+  <p class="muted">Rows = actual career field, columns = predicted. Numbers on the diagonal are correct predictions.</p>
+  <div class="tabs" data-tabs>
+    {% for m in data.models %}<button class="tab {{ 'active' if loop.first }}" data-target="cm-{{ m.slug }}">{{ m.name }}</button>{% endfor %}
+  </div>
+  {% for m in data.models %}
+    <div class="tab-panel {{ 'active' if loop.first }}" id="cm-{{ m.slug }}">
+      <img class="plot plot-narrow" src="{{ url_for('output_file', filename=m.confusion_image) }}" alt="Confusion matrix {{ m.name }}">
+    </div>
+  {% endfor %}
+</section>
+
+<section class="grid-2">
+  <div class="card">
+    <h2>What drives the Random Forest?</h2>
+    <img class="plot" src="{{ url_for('output_file', filename='rf_importance.png') }}" alt="Feature importance">
+  </div>
+  <div class="card">
+    <h2>Per-field results: {{ data.best_model }}</h2>
+    <div class="table-wrap">
+    <table class="sortable compact">
+      <thead><tr><th>Career field</th><th data-num>Precision</th><th data-num>Recall</th><th data-num>F1</th><th data-num>Students</th></tr></thead>
+      <tbody>{% for c in data.class_report %}
+        <tr><td>{{ c.label }}</td><td>{{ '%.2f' % c.precision }}</td><td>{{ '%.2f' % c.recall }}</td><td>{{ '%.2f' % c.f1 }}</td><td>{{ c.support }}</td></tr>
+      {% endfor %}</tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Preprocessing used</h2>
+  <ul>
+    <li><strong>Missing values:</strong> numbers filled with the median, text with the most frequent value (this dataset has none, but the pipeline is ready for them).</li>
+    <li><strong>Categorical columns</strong> ({{ data.categorical_features | map('nice') | join(', ') }}): one-hot encoded.</li>
+    <li><strong>Numeric columns</strong> ({{ data.numeric_features | length }}): standardised for KNN and Naive Bayes; the tree models use them unscaled.</li>
+    <li><strong>Train/test split:</strong> 80/20, stratified by career field, fixed random seed.</li>
+    <li><strong>Rows:</strong> {{ "{:,}".format(data.not_placed_rows_removed) }} students labelled "Not Placed" were left out because "Not Placed" is not a career field.</li>
+    {% for reason, cols in data.dropped.items() %}<li><strong>Dropped ({{ reason }}):</strong> {{ cols | map('nice') | join(', ') }}</li>{% endfor %}
+  </ul>
+  <img class="plot plot-narrow" src="{{ url_for('output_file', filename='career_distribution.png') }}" alt="Career distribution">
+</section>
+{% endblock %}

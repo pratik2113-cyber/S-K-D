@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+{% if not summary %}
+  <section class="hero">
+    <h1>Almost there</h1>
+    <p>The models have not been trained yet. Open a terminal in the project folder and run
+       <code>python train.py</code>, then refresh this page.</p>
+  </section>
+{% else %}
+  <section class="hero">
+    <h1>Student Skill DNA</h1>
+    <p>An AI career intelligence system. It predicts likely career fields, groups students by skill
+       profile, finds skill patterns and flags unusual profiles, all learned from a real student dataset.</p>
+    <div class="hero-actions">
+      <a class="btn" href="{{ url_for('predict') }}">Try a prediction</a>
+      <a class="btn btn-ghost" href="{{ url_for('models') }}">See model results</a>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><span class="stat-value">{{ "{:,}".format(summary.n_students) }}</span><span class="stat-label">Students in dataset</span></div>
+    <div class="stat"><span class="stat-value">{{ summary.n_features }}</span><span class="stat-label">Features used (of {{ summary.n_columns }} columns)</span></div>
+    <div class="stat"><span class="stat-value">{{ summary.n_clusters }}</span><span class="stat-label">Skill clusters (elbow method)</span></div>
+    <div class="stat"><span class="stat-value">{{ "{:,}".format(summary.n_outliers) }}</span><span class="stat-label">Unusual profiles</span></div>
+    <div class="stat"><span class="stat-value">{{ summary.n_rules }}</span><span class="stat-label">Association rules</span></div>
+    <div class="stat"><span class="stat-value">{{ summary.best_accuracy | pct(1) }}</span><span class="stat-label">Best model: {{ summary.best_model }}</span></div>
+  </section>
+
+  <section class="grid-2">
+    <div class="card">
+      <h2>Model evaluation</h2>
+      <p class="muted">Test-set results across {{ summary.n_classes }} career fields
+         ({{ "{:,}".format(summary.n_supervised_students) }} placed students).</p>
+      <table>
+        <thead><tr><th>Model</th><th>Accuracy</th><th>F1 (macro)</th></tr></thead>
+        <tbody>
+        {% for m in models.models %}
+          <tr class="{{ 'best' if m.name == models.best_model }}">
+            <td>{{ m.name }}{% if m.name == models.best_model %} <span class="badge">best F1</span>{% endif %}</td>
+            <td>{{ m.accuracy | pct }}</td><td>{{ m.f1 | pct }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p class="muted small">Majority-class baseline: {{ models.baselines.majority_class.accuracy | pct }}
+        {% if models.baselines.major_only_rule %} | "Major only" rule: {{ models.baselines.major_only_rule.accuracy | pct }}{% endif %}</p>
+      <a href="{{ url_for('models') }}">Full comparison &rarr;</a>
+    </div>
+    <div class="card">
+      <h2>Skill clusters</h2>
+      <p class="muted">Students grouped by programming, projects, certifications, internships,
+         hackathons, soft skills and CGPA.</p>
+      <table>
+        <thead><tr><th>Cluster</th><th>Students</th><th>Profile</th></tr></thead>
+        <tbody>
+        {% for c in clusters.clusters %}
+          <tr><td>{{ c.id }}</td><td>{{ "{:,}".format(c.size) }}</td><td>{{ c.title }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <a href="{{ url_for('clusters') }}">Explore clusters &rarr;</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Skill distribution</h2>
+    <img class="plot" src="{{ url_for('output_file', filename='skill_distribution.png') }}" alt="Skill distributions">
+  </section>
+  <section class="card">
+    <h2>Students per career field</h2>
+    <img class="plot plot-narrow" src="{{ url_for('output_file', filename='career_distribution.png') }}" alt="Career field distribution">
+  </section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Outliers{% endblock %}
+{% block content %}
+<h1 class="page-title">Outliers</h1>
+<p class="lead">{{ data.method }} flags student profiles whose combination of
+  <strong>{{ data.features | map('nice') | join(', ') }}</strong> is rare in this dataset.</p>
+
+<div class="note"><strong>Important:</strong> an outlier is only an <em>unusual data pattern</em>, for example a rare
+  mix of high and low scores. It is <strong>not</strong> a judgment of the student; an unusual profile is not a good or bad one.</div>
+
+<section class="stats">
+  <div class="stat"><span class="stat-value">{{ "{:,}".format(data.n_outliers) }}</span><span class="stat-label">Unusual profiles flagged</span></div>
+  <div class="stat"><span class="stat-value">{{ data.share | pct(1) }}</span><span class="stat-label">Share of {{ "{:,}".format(data.n_students) }} students</span></div>
+  <div class="stat"><span class="stat-value">{{ data.contamination | pct(0) }}</span><span class="stat-label">Expected share (setting)</span></div>
+</section>
+
+<section class="card">
+  <h2>Outlier plot</h2>
+  <img class="plot plot-narrow" src="{{ url_for('output_file', filename='outlier_plot.png') }}" alt="Outlier plot">
+  <p class="muted small">Each dot is a student, squeezed into 2 axes with PCA. Red dots are the flagged profiles.</p>
+</section>
+
+<section class="card">
+  <h2>Which columns make profiles unusual?</h2>
+  <p class="muted">Average distance from the dataset average (in standard deviations) among flagged profiles.</p>
+  {% for f in data.by_feature %}
+    <div class="bar-row">
+      <span class="bar-label">{{ f.feature | nice }}</span>
+      <div class="bar"><div class="bar-fill" style="width: {{ [f.avg_abs_z / (data.by_feature[0].avg_abs_z or 1) * 100, 100] | min | round(1) }}%"></div></div>
+      <span class="bar-value">{{ f.avg_abs_z }}</span>
+    </div>
+  {% endfor %}
+</section>
+
+<section class="card">
+  <h2>Most unusual profiles (top {{ data.top | length }})</h2>
+  <div class="table-wrap">
+  <table class="sortable">
+    <thead><tr><th>Student ID</th><th data-num>Unusualness score</th><th>Most unusual on</th>
+      {% for f in data.features %}<th data-num>{{ f | nice }}</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for r in data.top %}
+      <tr><td>{{ r.student_id }}</td><td>{{ r.score }}</td><td>{{ r.why | join('; ') | nice }}</td>
+        {% for f in data.features %}<td>{{ '%g' % r['values'][f] }}</td>{% endfor %}</tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

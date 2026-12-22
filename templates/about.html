@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+{% block content %}
+<h1 class="page-title">About this project</h1>
+<p class="lead">Student Skill DNA is a B.Tech machine learning project that turns a student dataset into career
+  insights using both supervised and unsupervised learning.</p>
+
+<section class="card">
+  <h2>Dataset</h2>
+  <p>Kaggle "Student Career Success Prediction": {{ "{:,}".format(summary.n_students) }} students and
+     {{ summary.n_columns }} columns covering academics, technical skills, projects, internships, certifications,
+     hackathons, soft skills and placement outcome. No data is simulated or edited by this app.</p>
+</section>
+
+<section class="card">
+  <h2>What was built</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Syllabus unit</th><th>Technique</th><th>Page</th></tr></thead>
+    <tbody>
+      <tr><td>Unit III (supervised)</td><td>Decision Tree, KNN, Naive Bayes, Random Forest (ensemble); accuracy, precision, recall, F1, confusion matrix</td><td><a href="{{ url_for('models') }}">Model Comparison</a>, <a href="{{ url_for('predict') }}">Student Prediction</a></td></tr>
+      <tr><td>Unit IV (unsupervised)</td><td>K-Means with Elbow Method; hierarchical clustering with dendrogram</td><td><a href="{{ url_for('clusters') }}">Student Clusters</a></td></tr>
+      <tr><td>Unit IV</td><td>Association rules with Apriori (support, confidence, lift)</td><td><a href="{{ url_for('rules') }}">Association Rules</a></td></tr>
+      <tr><td>Unit IV</td><td>Outlier detection with Isolation Forest</td><td><a href="{{ url_for('outliers') }}">Outliers</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>How it works</h2>
+  <ol>
+    <li><code>python train.py</code> loads the CSV, trains and evaluates all models, runs the clustering, rules and outlier analysis, then saves models in <code>models/</code> and charts and results in <code>outputs/</code>.</li>
+    <li><code>python app.py</code> starts this Flask app, which only reads those saved files. Predictions use the saved pipeline, so form input gets the same preprocessing as the training data.</li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Important limitations</h2>
+  <ul>
+    <li>Predictions are statistical estimates from patterns in one dataset, not guarantees about a real student's career.</li>
+    <li>In this dataset the <strong>Major</strong> largely decides which career fields are possible, and the simple "Major only" rule scores
+        {% if models.baselines.major_only_rule %}{{ models.baselines.major_only_rule.accuracy | pct }}{% else %}similar{% endif %} accuracy,
+        close to the best model ({{ models.best_model }}, {{ models.models | selectattr('name', 'equalto', models.best_model) | map(attribute='accuracy') | first | pct }}).
+        Skills add little beyond that here.</li>
+    <li>Columns known only after placement (placement status, company tier, placement mode, salary) are excluded to avoid data leakage; age and gender are excluded to avoid demographic bias.</li>
+    <li>Clusters, rules and outliers describe data patterns. They do not show cause and effect and are not judgments of any student.</li>
+    <li>Hierarchical clustering uses a random sample of {{ cl.hierarchical.sample_size }} students because it is too slow on the full dataset.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Tech stack</h2>
+  <p>Python, Flask, HTML, CSS, JavaScript, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, mlxtend, Joblib.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,223 @@
+{
+  "groups": [
+    {
+      "title": "Academic background",
+      "fields": [
+        {
+          "name": "University_Year",
+          "type": "select",
+          "choices": [
+            "Freshman",
+            "Sophomore",
+            "Junior",
+            "Senior"
+          ],
+          "default": "Junior"
+        },
+        {
+          "name": "Major",
+          "type": "select",
+          "choices": [
+            "Artificial Intelligence",
+            "Business Analytics",
+            "Computer Science",
+            "Cybersecurity",
+            "Data Science",
+            "Electrical Engineering",
+            "Information Technology",
+            "Software Engineering"
+          ],
+          "default": "Computer Science"
+        },
+        {
+          "name": "Attendance_Percentage",
+          "type": "number",
+          "min": 50.0,
+          "max": 100.0,
+          "default": 82.0,
+          "step": 1,
+          "is_int": true,
+          "slider": false
+        },
+        {
+          "name": "Study_Hours_Per_Week",
+          "type": "number",
+          "min": 5.0,
+          "max": 45.0,
+          "default": 21.0,
+          "step": 1,
+          "is_int": true,
+          "slider": false
+        },
+        {
+          "name": "CGPA",
+          "type": "number",
+          "min": 2.0,
+          "max": 4.0,
+          "default": 3.11,
+          "step": 0.01,
+          "is_int": false,
+          "slider": true
+        },
+        {
+          "name": "Academic_Performance",
+          "type": "select",
+          "choices": [
+            "Poor",
+            "Average",
+            "Good",
+            "Excellent"
+          ],
+          "default": "Average"
+        }
+      ]
+    },
+    {
+      "title": "Technical skills and experience",
+      "fields": [
+        {
+          "name": "Programming_Skill",
+          "type": "number",
+          "min": 1.0,
+          "max": 10.0,
+          "default": 7.0,
+          "step": 1,
+          "is_int": true,
+          "slider": true
+        },
+        {
+          "name": "Projects_Completed",
+          "type": "number",
+          "min": 0.0,
+          "max": 15.0,
+          "default": 9.0,
+          "step": 1,
+          "is_int": true,
+          "slider": true
+        },
+        {
+          "name": "Certifications",
+          "type": "number",
+          "min": 0.0,
+          "max": 8.0,
+          "default": 2.0,
+          "step": 1,
+          "is_int": true,
+          "slider": true
+        },
+        {
+          "name": "Hackathons",
+          "type": "number",
+          "min": 0.0,
+          "max": 10.0,
+          "default": 3.0,
+          "step": 1,
+          "is_int": true,
+          "slider": true
+        },
+        {
+          "name": "Internships",
+          "type": "number",
+          "min": 0.0,
+          "max": 5.0,
+          "default": 4.0,
+          "step": 1,
+          "is_int": true,
+          "slider": true
+        },
+        {
+          "name": "GitHub_Profile",
+          "type": "select",
+          "choices": [
+            "No",
+            "Yes"
+          ],
+          "default": "Yes"
+        }
+      ]
+    },
+    {
+      "title": "Soft skills and profile",
+      "fields": [
+        {
+          "name": "Communication_Skills",
+          "type": "number",
+          "min": 3.0,
+          "max": 10.0,
+          "default": 9.0,
+          "step": 1,
+          "is_int": true,
+          "slider": true
+        },
+        {
+          "name": "Teamwork",
+          "type": "number",
+          "min": 2.0,
+          "max": 10.0,
+          "default": 7.0,
+          "step": 1,
+          "is_int": true,
+          "slider": true
+        },
+        {
+          "name": "Problem_Solving",
+          "type": "number",
+          "min": 1.0,
+          "max": 10.0,
+          "default": 7.0,
+          "step": 1,
+          "is_int": true,
+          "slider": true
+        },
+        {
+          "name": "Leadership_Experience",
+          "type": "select",
+          "choices": [
+            "No",
+            "Yes"
+          ],
+          "default": "No"
+        },
+        {
+          "name": "English_Proficiency",
+          "type": "select",
+          "choices": [
+            "Basic",
+            "Intermediate",
+            "Advanced"
+          ],
+          "default": "Advanced"
+        },
+        {
+          "name": "LinkedIn_Profile",
+          "type": "select",
+          "choices": [
+            "No",
+            "Yes"
+          ],
+          "default": "Yes"
+        },
+        {
+          "name": "Resume_Score",
+          "type": "number",
+          "min": 44.0,
+          "max": 100.0,
+          "default": 100.0,
+          "step": 1,
+          "is_int": true,
+          "slider": false
+        },
+        {
+          "name": "Interview_Score",
+          "type": "number",
+          "min": 17.0,
+          "max": 100.0,
+          "default": 78.0,
+          "step": 1,
+          "is_int": true,
+          "slider": false
+        }
+      ]
+    }
+  ]
+}

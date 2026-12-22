@@ -1,0 +1,320 @@
+{
+  "target": "Career_Field",
+  "n_students": 39040,
+  "n_train": 31232,
+  "n_test": 7808,
+  "n_classes": 16,
+  "classes": [
+    "AI Engineer",
+    "Automation Engineer",
+    "Backend Developer",
+    "Business Analyst",
+    "Cloud Engineer",
+    "Cybersecurity Analyst",
+    "Data Analyst",
+    "Data Scientist",
+    "DevOps Engineer",
+    "Embedded Systems Engineer",
+    "Full Stack Developer",
+    "IT Support Engineer",
+    "Machine Learning Engineer",
+    "Penetration Tester",
+    "SOC Analyst",
+    "Software Engineer"
+  ],
+  "numeric_features": [
+    "Attendance_Percentage",
+    "Study_Hours_Per_Week",
+    "CGPA",
+    "Programming_Skill",
+    "Projects_Completed",
+    "Certifications",
+    "Hackathons",
+    "Internships",
+    "Resume_Score",
+    "Communication_Skills",
+    "Teamwork",
+    "Problem_Solving",
+    "Interview_Score"
+  ],
+  "categorical_features": [
+    "University_Year",
+    "Major",
+    "Academic_Performance",
+    "GitHub_Profile",
+    "Leadership_Experience",
+    "LinkedIn_Profile",
+    "English_Proficiency"
+  ],
+  "dropped": {
+    "Identifier": [
+      "Student_ID"
+    ],
+    "Leakage (known only after placement)": [
+      "Placement_Status",
+      "Company_Tier",
+      "Placement_Mode",
+      "Starting_Salary_USD"
+    ],
+    "Derived composite score": [
+      "Employability_Score"
+    ],
+    "Demographic": [
+      "Age",
+      "Gender"
+    ]
+  },
+  "not_placed_rows_removed": 10960,
+  "baselines": {
+    "majority_class": {
+      "label": "Software Engineer",
+      "accuracy": 0.1676485655737705
+    },
+    "major_only_rule": {
+      "accuracy": 0.39626024590163933
+    }
+  },
+  "models": [
+    {
+      "name": "Decision Tree",
+      "slug": "decision_tree",
+      "accuracy": 0.3870389344262295,
+      "precision": 0.3856358522546468,
+      "recall": 0.4090638034434726,
+      "f1": 0.3628916781270279,
+      "top3_accuracy": 1.0,
+      "train_seconds": 0.2,
+      "confusion_image": "cm_decision_tree.png"
+    },
+    {
+      "name": "KNN",
+      "slug": "knn",
+      "accuracy": 0.3490010245901639,
+      "precision": 0.372326745098357,
+      "recall": 0.335974774542836,
+      "f1": 0.3487411516263436,
+      "top3_accuracy": 0.8163422131147541,
+      "train_seconds": 0.1,
+      "confusion_image": "cm_knn.png"
+    },
+    {
+      "name": "Naive Bayes",
+      "slug": "naive_bayes",
+      "accuracy": 0.39241803278688525,
+      "precision": 0.3915675353091813,
+      "recall": 0.4703586740897408,
+      "f1": 0.37327954452015044,
+      "top3_accuracy": 1.0,
+      "train_seconds": 0.1,
+      "confusion_image": "cm_naive_bayes.png"
+    },
+    {
+      "name": "Random Forest",
+      "slug": "random_forest",
+      "accuracy": 0.3921618852459016,
+      "precision": 0.4083645908043657,
+      "recall": 0.4063407174978605,
+      "f1": 0.4023332111648332,
+      "top3_accuracy": 1.0,
+      "train_seconds": 0.6,
+      "confusion_image": "cm_random_forest.png"
+    }
+  ],
+  "best_model": "Random Forest",
+  "class_report": [
+    {
+      "label": "AI Engineer",
+      "precision": 0.32993630573248406,
+      "recall": 0.341688654353562,
+      "f1": 0.3357096565132858,
+      "support": 758
+    },
+    {
+      "label": "Automation Engineer",
+      "precision": 0.514792899408284,
+      "recall": 0.5612903225806452,
+      "f1": 0.5370370370370371,
+      "support": 155
+    },
+    {
+      "label": "Backend Developer",
+      "precision": 0.33872832369942196,
+      "recall": 0.4373134328358209,
+      "f1": 0.3817589576547231,
+      "support": 670
+    },
+    {
+      "label": "Business Analyst",
+      "precision": 0.5275080906148867,
+      "recall": 0.659919028340081,
+      "f1": 0.5863309352517986,
+      "support": 247
+    },
+    {
+      "label": "Cloud Engineer",
+      "precision": 0.48859934853420195,
+      "recall": 0.43731778425655976,
+      "f1": 0.46153846153846156,
+      "support": 343
+    },
+    {
+      "label": "Cybersecurity Analyst",
+      "precision": 0.3798449612403101,
+      "recall": 0.3712121212121212,
+      "f1": 0.37547892720306514,
+      "support": 264
+    },
+    {
+      "label": "Data Analyst",
+      "precision": 0.39488636363636365,
+      "recall": 0.25272727272727274,
+      "f1": 0.3082039911308204,
+      "support": 550
+    },
+    {
+      "label": "Data Scientist",
+      "precision": 0.33572159672466734,
+      "recall": 0.4265279583875163,
+      "f1": 0.3757159221076747,
+      "support": 769
+    },
+    {
+      "label": "DevOps Engineer",
+      "precision": 0.4906015037593985,
+      "recall": 0.4059097978227061,
+      "f1": 0.4442553191489362,
+      "support": 643
+    },
+    {
+      "label": "Embedded Systems Engineer",
+      "precision": 0.5072463768115942,
+      "recall": 0.4605263157894737,
+      "f1": 0.4827586206896552,
+      "support": 152
+    },
+    {
+      "label": "Full Stack Developer",
+      "precision": 0.31625835189309576,
+      "recall": 0.221875,
+      "f1": 0.26078971533516987,
+      "support": 640
+    },
+    {
+      "label": "IT Support Engineer",
+      "precision": 0.4987012987012987,
+      "recall": 0.5501432664756447,
+      "f1": 0.5231607629427792,
+      "support": 349
+    },
+    {
+      "label": "Machine Learning Engineer",
+      "precision": 0.30513595166163143,
+      "recall": 0.23488372093023255,
+      "f1": 0.26544021024967146,
+      "support": 430
+    },
+    {
+      "label": "Penetration Tester",
+      "precision": 0.3473053892215569,
+      "recall": 0.2230769230769231,
+      "f1": 0.2716627634660422,
+      "support": 260
+    },
+    {
+      "label": "SOC Analyst",
+      "precision": 0.33695652173913043,
+      "recall": 0.46096654275092935,
+      "f1": 0.3893249607535322,
+      "support": 269
+    },
+    {
+      "label": "Software Engineer",
+      "precision": 0.4216101694915254,
+      "recall": 0.4560733384262796,
+      "f1": 0.4381651376146789,
+      "support": 1309
+    }
+  ],
+  "importances": [
+    {
+      "feature": "Major",
+      "importance": 0.7980402031788751
+    },
+    {
+      "feature": "Programming_Skill",
+      "importance": 0.0218211773572328
+    },
+    {
+      "feature": "CGPA",
+      "importance": 0.01949093032304553
+    },
+    {
+      "feature": "Interview_Score",
+      "importance": 0.018096355873647964
+    },
+    {
+      "feature": "Attendance_Percentage",
+      "importance": 0.016154283234128458
+    },
+    {
+      "feature": "Study_Hours_Per_Week",
+      "importance": 0.016103992946155003
+    },
+    {
+      "feature": "GitHub_Profile",
+      "importance": 0.014836851359149424
+    },
+    {
+      "feature": "Projects_Completed",
+      "importance": 0.011994891541005854
+    },
+    {
+      "feature": "Hackathons",
+      "importance": 0.009772568596889785
+    },
+    {
+      "feature": "University_Year",
+      "importance": 0.009553445035356527
+    },
+    {
+      "feature": "Problem_Solving",
+      "importance": 0.009485960320324725
+    },
+    {
+      "feature": "Resume_Score",
+      "importance": 0.009076214205398692
+    },
+    {
+      "feature": "Teamwork",
+      "importance": 0.00847596217734105
+    },
+    {
+      "feature": "Certifications",
+      "importance": 0.008359902867026495
+    },
+    {
+      "feature": "Communication_Skills",
+      "importance": 0.006796972281935312
+    },
+    {
+      "feature": "Academic_Performance",
+      "importance": 0.005317453395923242
+    },
+    {
+      "feature": "LinkedIn_Profile",
+      "importance": 0.004826068112572822
+    },
+    {
+      "feature": "Internships",
+      "importance": 0.004781457656096885
+    },
+    {
+      "feature": "Leadership_Experience",
+      "importance": 0.00400582267804316
+    },
+    {
+      "feature": "English_Proficiency",
+      "importance": 0.003009486859850972
+    }
+  ]
+}

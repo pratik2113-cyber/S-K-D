@@ -1,0 +1,533 @@
+{
+  "features": [
+    "Programming_Skill",
+    "Projects_Completed",
+    "Certifications",
+    "Internships",
+    "Hackathons",
+    "Communication_Skills",
+    "Teamwork",
+    "Problem_Solving",
+    "CGPA"
+  ],
+  "method": "Isolation Forest",
+  "contamination": 0.02,
+  "n_outliers": 1000,
+  "n_students": 50000,
+  "share": 0.02,
+  "by_feature": [
+    {
+      "feature": "Internships",
+      "avg_abs_z": 2.03
+    },
+    {
+      "feature": "Programming_Skill",
+      "avg_abs_z": 1.96
+    },
+    {
+      "feature": "Problem_Solving",
+      "avg_abs_z": 1.93
+    },
+    {
+      "feature": "Projects_Completed",
+      "avg_abs_z": 1.73
+    },
+    {
+      "feature": "Communication_Skills",
+      "avg_abs_z": 1.57
+    },
+    {
+      "feature": "CGPA",
+      "avg_abs_z": 1.46
+    },
+    {
+      "feature": "Hackathons",
+      "avg_abs_z": 1.38
+    },
+    {
+      "feature": "Teamwork",
+      "avg_abs_z": 1.18
+    },
+    {
+      "feature": "Certifications",
+      "avg_abs_z": 1.09
+    }
+  ],
+  "top": [
+    {
+      "student_id": "ST030441",
+      "score": 0.683,
+      "why": [
+        "Programming Skill = 2 (z = -3.4)",
+        "Problem Solving = 2 (z = -3.1)"
+      ],
+      "values": {
+        "Programming_Skill": 2.0,
+        "Projects_Completed": 2.0,
+        "Certifications": 0.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 3.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.69
+      }
+    },
+    {
+      "student_id": "ST039259",
+      "score": 0.681,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Projects Completed = 0 (z = -3.4)"
+      ],
+      "values": {
+        "Programming_Skill": 2.0,
+        "Projects_Completed": 0.0,
+        "Certifications": 1.0,
+        "Internships": 0.0,
+        "Hackathons": 1.0,
+        "Communication_Skills": 4.0,
+        "Teamwork": 7.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.34
+      }
+    },
+    {
+      "student_id": "ST003411",
+      "score": 0.676,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Programming Skill = 3 (z = -2.7)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 2.0,
+        "Certifications": 1.0,
+        "Internships": 0.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 3.0,
+        "Problem_Solving": 4.0,
+        "CGPA": 2.36
+      }
+    },
+    {
+      "student_id": "ST018732",
+      "score": 0.673,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Programming Skill = 2 (z = -3.4)"
+      ],
+      "values": {
+        "Programming_Skill": 2.0,
+        "Projects_Completed": 4.0,
+        "Certifications": 3.0,
+        "Internships": 0.0,
+        "Hackathons": 1.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 4.0,
+        "Problem_Solving": 3.0,
+        "CGPA": 2.32
+      }
+    },
+    {
+      "student_id": "ST039586",
+      "score": 0.673,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Problem Solving = 2 (z = -3.1)"
+      ],
+      "values": {
+        "Programming_Skill": 5.0,
+        "Projects_Completed": 1.0,
+        "Certifications": 3.0,
+        "Internships": 0.0,
+        "Hackathons": 7.0,
+        "Communication_Skills": 6.0,
+        "Teamwork": 8.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.44
+      }
+    },
+    {
+      "student_id": "ST045847",
+      "score": 0.671,
+      "why": [
+        "Communication Skills = 3 (z = -3.9)",
+        "Problem Solving = 1 (z = -3.7)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 3.0,
+        "Certifications": 2.0,
+        "Internships": 1.0,
+        "Hackathons": 1.0,
+        "Communication_Skills": 3.0,
+        "Teamwork": 5.0,
+        "Problem_Solving": 1.0,
+        "CGPA": 2.37
+      }
+    },
+    {
+      "student_id": "ST011951",
+      "score": 0.67,
+      "why": [
+        "Programming Skill = 2 (z = -3.4)",
+        "Certifications = 6 (z = +3.1)"
+      ],
+      "values": {
+        "Programming_Skill": 2.0,
+        "Projects_Completed": 4.0,
+        "Certifications": 6.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 7.0,
+        "Teamwork": 4.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.61
+      }
+    },
+    {
+      "student_id": "ST034939",
+      "score": 0.667,
+      "why": [
+        "Problem Solving = 1 (z = -3.7)",
+        "Internships = 1 (z = -3.0)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 6.0,
+        "Certifications": 4.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 4.0,
+        "Problem_Solving": 1.0,
+        "CGPA": 2.63
+      }
+    },
+    {
+      "student_id": "ST030017",
+      "score": 0.666,
+      "why": [
+        "Communication Skills = 4 (z = -3.2)",
+        "Projects Completed = 1 (z = -3.0)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 1.0,
+        "Certifications": 0.0,
+        "Internships": 2.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 4.0,
+        "Teamwork": 4.0,
+        "Problem_Solving": 3.0,
+        "CGPA": 2.64
+      }
+    },
+    {
+      "student_id": "ST009649",
+      "score": 0.665,
+      "why": [
+        "Programming Skill = 1 (z = -4.1)",
+        "Problem Solving = 1 (z = -3.7)"
+      ],
+      "values": {
+        "Programming_Skill": 1.0,
+        "Projects_Completed": 0.0,
+        "Certifications": 1.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 5.0,
+        "Problem_Solving": 1.0,
+        "CGPA": 2.7
+      }
+    },
+    {
+      "student_id": "ST037364",
+      "score": 0.665,
+      "why": [
+        "Communication Skills = 4 (z = -3.2)",
+        "Problem Solving = 2 (z = -3.1)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 6.0,
+        "Certifications": 0.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 4.0,
+        "Teamwork": 6.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.43
+      }
+    },
+    {
+      "student_id": "ST033591",
+      "score": 0.664,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Projects Completed = 1 (z = -3.0)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 1.0,
+        "Certifications": 0.0,
+        "Internships": 0.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 6.0,
+        "Teamwork": 4.0,
+        "Problem_Solving": 3.0,
+        "CGPA": 2.34
+      }
+    },
+    {
+      "student_id": "ST039523",
+      "score": 0.664,
+      "why": [
+        "Problem Solving = 2 (z = -3.1)",
+        "Internships = 1 (z = -3.0)"
+      ],
+      "values": {
+        "Programming_Skill": 4.0,
+        "Projects_Completed": 5.0,
+        "Certifications": 0.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 4.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.44
+      }
+    },
+    {
+      "student_id": "ST032961",
+      "score": 0.663,
+      "why": [
+        "CGPA = 2.06 (z = -3.6)",
+        "Problem Solving = 2 (z = -3.1)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 4.0,
+        "Certifications": 3.0,
+        "Internships": 1.0,
+        "Hackathons": 4.0,
+        "Communication_Skills": 7.0,
+        "Teamwork": 10.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.06
+      }
+    },
+    {
+      "student_id": "ST046672",
+      "score": 0.663,
+      "why": [
+        "Problem Solving = 2 (z = -3.1)",
+        "Programming Skill = 3 (z = -2.7)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 4.0,
+        "Certifications": 2.0,
+        "Internships": 3.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 3.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.38
+      }
+    },
+    {
+      "student_id": "ST003758",
+      "score": 0.663,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Communication Skills = 4 (z = -3.2)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 1.0,
+        "Certifications": 3.0,
+        "Internships": 0.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 4.0,
+        "Teamwork": 6.0,
+        "Problem_Solving": 3.0,
+        "CGPA": 2.8
+      }
+    },
+    {
+      "student_id": "ST022085",
+      "score": 0.662,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Projects Completed = 2 (z = -2.6)"
+      ],
+      "values": {
+        "Programming_Skill": 5.0,
+        "Projects_Completed": 2.0,
+        "Certifications": 5.0,
+        "Internships": 0.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 4.0,
+        "Problem_Solving": 6.0,
+        "CGPA": 2.44
+      }
+    },
+    {
+      "student_id": "ST011221",
+      "score": 0.661,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Communication Skills = 4 (z = -3.2)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 4.0,
+        "Certifications": 4.0,
+        "Internships": 0.0,
+        "Hackathons": 1.0,
+        "Communication_Skills": 4.0,
+        "Teamwork": 6.0,
+        "Problem_Solving": 4.0,
+        "CGPA": 2.36
+      }
+    },
+    {
+      "student_id": "ST038312",
+      "score": 0.658,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Programming Skill = 2 (z = -3.4)"
+      ],
+      "values": {
+        "Programming_Skill": 2.0,
+        "Projects_Completed": 1.0,
+        "Certifications": 0.0,
+        "Internships": 0.0,
+        "Hackathons": 3.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 5.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.61
+      }
+    },
+    {
+      "student_id": "ST042244",
+      "score": 0.658,
+      "why": [
+        "Internships = 0 (z = -4.0)",
+        "Communication Skills = 3 (z = -3.9)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 2.0,
+        "Certifications": 3.0,
+        "Internships": 0.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 3.0,
+        "Teamwork": 5.0,
+        "Problem_Solving": 5.0,
+        "CGPA": 2.52
+      }
+    },
+    {
+      "student_id": "ST027834",
+      "score": 0.657,
+      "why": [
+        "Communication Skills = 4 (z = -3.2)",
+        "Internships = 1 (z = -3.0)"
+      ],
+      "values": {
+        "Programming_Skill": 4.0,
+        "Projects_Completed": 8.0,
+        "Certifications": 0.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 4.0,
+        "Teamwork": 4.0,
+        "Problem_Solving": 5.0,
+        "CGPA": 2.36
+      }
+    },
+    {
+      "student_id": "ST037760",
+      "score": 0.656,
+      "why": [
+        "Problem Solving = 2 (z = -3.1)",
+        "Internships = 1 (z = -3.0)"
+      ],
+      "values": {
+        "Programming_Skill": 4.0,
+        "Projects_Completed": 8.0,
+        "Certifications": 0.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 5.0,
+        "Teamwork": 3.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.78
+      }
+    },
+    {
+      "student_id": "ST015712",
+      "score": 0.656,
+      "why": [
+        "Internships = 1 (z = -3.0)",
+        "Programming Skill = 3 (z = -2.7)"
+      ],
+      "values": {
+        "Programming_Skill": 3.0,
+        "Projects_Completed": 3.0,
+        "Certifications": 0.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 9.0,
+        "Teamwork": 8.0,
+        "Problem_Solving": 3.0,
+        "CGPA": 2.31
+      }
+    },
+    {
+      "student_id": "ST036702",
+      "score": 0.655,
+      "why": [
+        "Programming Skill = 2 (z = -3.4)",
+        "CGPA = 2.12 (z = -3.4)"
+      ],
+      "values": {
+        "Programming_Skill": 2.0,
+        "Projects_Completed": 3.0,
+        "Certifications": 4.0,
+        "Internships": 2.0,
+        "Hackathons": 2.0,
+        "Communication_Skills": 10.0,
+        "Teamwork": 7.0,
+        "Problem_Solving": 2.0,
+        "CGPA": 2.12
+      }
+    },
+    {
+      "student_id": "ST002459",
+      "score": 0.654,
+      "why": [
+        "Problem Solving = 1 (z = -3.7)",
+        "Programming Skill = 2 (z = -3.4)"
+      ],
+      "values": {
+        "Programming_Skill": 2.0,
+        "Projects_Completed": 1.0,
+        "Certifications": 1.0,
+        "Internships": 1.0,
+        "Hackathons": 0.0,
+        "Communication_Skills": 6.0,
+        "Teamwork": 5.0,
+        "Problem_Solving": 1.0,
+        "CGPA": 2.53
+      }
+    }
+  ]
+}

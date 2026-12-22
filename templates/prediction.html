@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}Student Prediction{% endblock %}
+{% block content %}
+<h1 class="page-title">Student Prediction</h1>
+<p class="lead">Enter a student profile. The same preprocessing used in training is applied, then the trained
+  model estimates which career field the profile most resembles in the training dataset.</p>
+
+{% if error %}<div class="alert alert-error">{{ error }}</div>{% endif %}
+
+{% if result %}
+<section class="card result">
+  <h2>Prediction result</h2>
+  <p class="muted">Model used: <strong>{{ result.model }}</strong></p>
+  <div class="top-pick">
+    <span class="muted">Most likely career field in the training data</span>
+    <span class="pick">{{ result.ranking[0].label }}</span>
+    <span class="confidence">Model confidence: {{ result.ranking[0].prob | pct }}</span>
+  </div>
+  <h3>Top 3 career fields</h3>
+  {% for r in result.ranking %}
+    <div class="bar-row">
+      <span class="bar-label">{{ r.label }}</span>
+      <div class="bar"><div class="bar-fill" style="width: {{ (r.prob * 100) | round(1) }}%"></div></div>
+      <span class="bar-value">{{ r.prob | pct }}</span>
+    </div>
+  {% endfor %}
+  <div class="note">
+    <strong>Please read:</strong> this is a machine-learning estimate based on patterns in the training dataset,
+    not a guarantee or a recommendation. Across all test students this model picked the exact career field
+    {{ result.model_accuracy | pct }} of the time, and the true field was among its top 3 choices
+    {{ result.top3 | pct }} of the time. Confidence is the model's probability, not a promise of an outcome.
+  </div>
+  <h3>Skill cluster</h3>
+  <p>This profile is closest to <strong>Cluster {{ result.cluster.id }} ({{ result.cluster.title }})</strong>.
+     {{ result.cluster.description }}</p>
+  <h3>Profile you entered</h3>
+  <div class="profile-grid">
+    {% for title, items in profile %}
+      <div><h4>{{ title }}</h4>
+        <table class="compact">{% for name, value in items %}<tr><td>{{ name | nice }}</td><td>{{ value }}</td></tr>{% endfor %}</table>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<form method="post" class="card" id="predict-form">
+  <div class="form-model">
+    <label for="model">Model</label>
+    <select name="model" id="model">
+      {% for n in model_names %}<option value="{{ n }}" {{ 'selected' if n == selected_model }}>{{ n }}{{ ' (best F1)' if n == results.best_model }}</option>{% endfor %}
+    </select>
+  </div>
+  {% for group in groups %}
+    <h3>{{ group.title }}</h3>
+    <div class="form-grid">
+      {% for f in group.fields %}
+        {% set current = values.get(f.name, f.default) %}
+        <div class="field">
+          <label for="{{ f.name }}">{{ f.name | nice }}
+            {% if f.type == 'number' %}<span class="muted small">({{ '%g' % f.min }} to {{ '%g' % f.max }})</span>{% endif %}</label>
+          {% if f.type == 'select' %}
+            <select name="{{ f.name }}" id="{{ f.name }}">
+              {% for c in f.choices %}<option value="{{ c }}" {{ 'selected' if c|string == current|string }}>{{ c }}</option>{% endfor %}
+            </select>
+          {% elif f.slider %}
+            <div class="slider-row">
+              <input type="range" name="{{ f.name }}" id="{{ f.name }}" min="{{ f.min }}" max="{{ f.max }}" step="{{ f.step }}" value="{{ current }}">
+              <output>{{ current }}</output>
+            </div>
+          {% else %}
+            <input type="number" name="{{ f.name }}" id="{{ f.name }}" min="{{ f.min }}" max="{{ f.max }}" step="{{ f.step }}" value="{{ current }}">
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  {% endfor %}
+  <button type="submit" class="btn" id="predict-btn">Predict career field</button>
+</form>
+{% endblock %}

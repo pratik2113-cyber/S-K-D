@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Student Skill DNA{% endblock %} | Student Skill DNA</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="{{ url_for('index') }}"><span class="logo">DNA</span> Student Skill DNA</a>
+      <nav class="nav">
+        {% set links = [('index','Home'),('predict','Student Prediction'),('clusters','Student Clusters'),
+                        ('rules','Association Rules'),('outliers','Outliers'),('models','Model Comparison'),('about','About')] %}
+        {% for endpoint, label in links %}
+          <a href="{{ url_for(endpoint) }}" class="{{ 'active' if request.endpoint == endpoint }}">{{ label }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      Student Skill DNA - a B.Tech machine learning project. Results describe patterns in the training
+      dataset and are not guarantees about any real student.
+    </div>
+  </footer>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

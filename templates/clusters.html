@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Student Clusters{% endblock %}
+{% block content %}
+<h1 class="page-title">Student Clusters</h1>
+<p class="lead">Unsupervised learning: students are grouped by similar skill profiles using
+  <strong>{{ data.features | map('nice') | join(', ') }}</strong>.
+  The career field is <strong>not</strong> used, so the groups come purely from the skill data.</p>
+
+<section class="card">
+  <h2>1. Choosing k with the Elbow Method</h2>
+  <p>K-Means was run for k = {{ data.k_range[0] }} to {{ data.k_range[-1] }}. The "elbow" is where adding more
+     clusters stops reducing inertia much. The chosen value is <strong>k = {{ data.best_k }}</strong>
+     (found automatically as the point farthest from the straight line joining the first and last points).</p>
+  <img class="plot" src="{{ url_for('output_file', filename='elbow.png') }}" alt="Elbow graph">
+</section>
+
+<section class="card">
+  <h2>2. K-Means clusters</h2>
+  <div class="grid-2">
+    <img class="plot" src="{{ url_for('output_file', filename='cluster_plot.png') }}" alt="Cluster plot">
+    <img class="plot" src="{{ url_for('output_file', filename='cluster_profiles.png') }}" alt="Cluster profile heatmap">
+  </div>
+  <p class="muted small">Clusters are numbered from lowest to highest overall average skill level. The 2-D plot
+     squeezes {{ data.features | length }} columns into 2 axes (PCA), so clusters can overlap visually.</p>
+  <h3>Average value of each feature per cluster</h3>
+  <div class="table-wrap">
+  <table class="sortable">
+    <thead><tr><th>Cluster</th><th>Students</th>{% for f in data.features %}<th>{{ f | nice }}</th>{% endfor %}<th>Placed (not used for clustering)</th></tr></thead>
+    <tbody>
+      <tr class="muted-row"><td>All students</td><td></td>{% for f in data.features %}<td>{{ data.overall_means[f] }}</td>{% endfor %}<td></td></tr>
+      {% for c in data.clusters %}
+      <tr><td><strong>{{ c.id }}</strong></td><td>{{ "{:,}".format(c.size) }}</td>
+        {% for f in data.features %}<td>{{ c.means[f] }}</td>{% endfor %}
+        <td>{% if c.placed_rate is defined %}{{ c.placed_rate | pct(0) }}{% endif %}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <h3>What each cluster looks like</h3>
+  {% for c in data.clusters %}
+    <div class="cluster-desc"><span class="badge">Cluster {{ c.id }}</span> <strong>{{ c.title }}</strong><br>{{ c.description }}</div>
+  {% endfor %}
+  <div class="note">Descriptions compare each cluster with the dataset average (a difference of at least 0.3
+    standard deviations). They describe data patterns only; they are not labels of a student's ability or worth.</div>
+</section>
+
+<section class="card">
+  <h2>3. Hierarchical (agglomerative) clustering</h2>
+  <p>Hierarchical clustering needs distances between every pair of students, which is too slow for
+     {{ "{:,}".format(summary.n_students) }} students, so it is run on a random sample of
+     <strong>{{ data.hierarchical.sample_size }}</strong> students with Ward linkage. The dendrogram shows how
+     groups merge step by step; cutting it at the dashed line gives {{ data.hierarchical.n_clusters }} clusters.</p>
+  <img class="plot" src="{{ url_for('output_file', filename='dendrogram.png') }}" alt="Dendrogram">
+  <p>Agreement with K-Means on the same students (Adjusted Rand Index):
+     <strong>{{ '%.2f' % data.hierarchical.agreement_with_kmeans }}</strong>
+     <span class="muted small">(1 = identical groups, 0 = no more agreement than random)</span></p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Cluster</th><th>Sample size</th>{% for f in data.features %}<th>{{ f | nice }}</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for c in data.hierarchical.clusters %}
+      <tr><td><strong>{{ c.id }}</strong></td><td>{{ c.size }}</td>{% for f in data.features %}<td>{{ c.means[f] }}</td>{% endfor %}</tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

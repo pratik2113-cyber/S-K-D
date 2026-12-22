@@ -1,0 +1,15 @@
+{
+  "n_students": 50000,
+  "n_columns": 29,
+  "n_features": 20,
+  "n_cluster_features": 9,
+  "n_clusters": 5,
+  "n_outliers": 1000,
+  "n_rules": 257,
+  "n_itemsets": 291,
+  "best_model": "Random Forest",
+  "best_accuracy": 0.3921618852459016,
+  "best_f1": 0.4023332111648332,
+  "n_classes": 16,
+  "n_supervised_students": 39040
+}

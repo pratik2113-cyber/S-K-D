@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}Association Rules{% endblock %}
+{% block content %}
+<h1 class="page-title">Association Rules</h1>
+<p class="lead">Apriori (mlxtend) looks for skills that often appear <em>together</em>. Each student is one
+  "transaction"; a skill counts as present when the student is in the top quarter of the dataset for that column
+  (or answers "Yes" for profile columns).</p>
+
+<div class="note"><strong>Not cause and effect.</strong> A rule such as "A and B &rarr; C" only says these tend to occur
+  together in this dataset. It does not mean A or B causes C.</div>
+
+<section class="stats">
+  <div class="stat"><span class="stat-value">{{ "{:,}".format(data.n_transactions) }}</span><span class="stat-label">Transactions (students)</span></div>
+  <div class="stat"><span class="stat-value">{{ data.item_names | length }}</span><span class="stat-label">Skill items</span></div>
+  <div class="stat"><span class="stat-value">{{ data.n_frequent_itemsets }}</span><span class="stat-label">Frequent itemsets</span></div>
+  <div class="stat"><span class="stat-value">{{ data.n_rules }}</span><span class="stat-label">Rules found</span></div>
+</section>
+
+<section class="card">
+  <h2>How to read the numbers</h2>
+  <ul>
+    <li><strong>Support</strong>: share of all students that have every item in the rule.</li>
+    <li><strong>Confidence</strong>: among students with the "if" items, the share that also have the "then" item.</li>
+    <li><strong>Lift</strong>: how much more often the items occur together than if they were independent (above 1 = more than chance).</li>
+  </ul>
+  <p class="muted small">Settings used: min support {{ data.min_support }}, min confidence {{ data.min_confidence }},
+     min lift {{ data.min_lift }}, itemsets up to {{ data.max_len }} items.</p>
+  <h3>Items used and how common they are</h3>
+  <div class="chips">
+    {% for item, s in data.item_support.items() %}<span class="chip">{{ item | nice }} <em>{{ s | pct(0) }}</em></span>{% endfor %}
+  </div>
+</section>
+
+<section class="card">
+  <h2>Association rules (top {{ data.rules | length }} by lift)</h2>
+  <div class="filters">
+    <label>Min confidence <input type="number" id="f-conf" step="0.05" min="0" max="1" value="{{ data.min_confidence }}"></label>
+    <label>Min lift <input type="number" id="f-lift" step="0.1" min="0" value="{{ data.min_lift }}"></label>
+    <label>Search <input type="text" id="f-text" placeholder="e.g. Leadership"></label>
+    <span class="muted small" id="rule-count"></span>
+  </div>
+  <div class="table-wrap">
+  <table class="sortable" id="rules-table">
+    <thead><tr><th>If (all of)</th><th>Then</th><th data-num>Support</th><th data-num>Confidence</th><th data-num>Lift</th></tr></thead>
+    <tbody>
+    {% for r in data.rules %}
+      <tr data-conf="{{ r.confidence }}" data-lift="{{ r.lift }}">
+        <td>{{ r['if'] | nice }}</td><td>{{ r.then | nice }}</td>
+        <td>{{ '%.3f' % r.support }}</td><td>{{ '%.3f' % r.confidence }}</td><td>{{ '%.2f' % r.lift }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="grid-2">
+  <div class="card">
+    <h2>Frequent itemsets</h2>
+    <p class="muted small">Most common combinations of 2 or more skills.</p>
+    <div class="table-wrap">
+    <table class="sortable">
+      <thead><tr><th>Itemset</th><th data-num>Size</th><th data-num>Support</th></tr></thead>
+      <tbody>{% for i in data.itemsets %}<tr><td>{{ i.itemset | nice }}</td><td>{{ i.size }}</td><td>{{ '%.3f' % i.support }}</td></tr>{% endfor %}</tbody>
+    </table>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Support vs confidence</h2>
+    {% if data.has_plot %}<img class="plot" src="{{ url_for('output_file', filename='rules_scatter.png') }}" alt="Rules scatter plot">{% endif %}
+  </div>
+</section>
+{% endblock %}

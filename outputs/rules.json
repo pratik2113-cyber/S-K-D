@@ -1,0 +1,1991 @@
+{
+  "item_names": [
+    "Programming_Skill >= 8",
+    "Projects_Completed >= 10",
+    "Certifications >= 3",
+    "Internships >= 5",
+    "Hackathons >= 4",
+    "Communication_Skills >= 10",
+    "Teamwork >= 8",
+    "Problem_Solving >= 8",
+    "CGPA >= 3.31",
+    "GitHub_Profile = Yes",
+    "Leadership_Experience = Yes",
+    "LinkedIn_Profile = Yes"
+  ],
+  "n_transactions": 50000,
+  "item_support": {
+    "Programming_Skill >= 8": 0.4225,
+    "Projects_Completed >= 10": 0.3673,
+    "Certifications >= 3": 0.2804,
+    "Internships >= 5": 0.4196,
+    "Hackathons >= 4": 0.4028,
+    "Communication_Skills >= 10": 0.302,
+    "Teamwork >= 8": 0.3803,
+    "Problem_Solving >= 8": 0.4367,
+    "CGPA >= 3.31": 0.2505,
+    "GitHub_Profile = Yes": 0.8136,
+    "Leadership_Experience = Yes": 0.3919,
+    "LinkedIn_Profile = Yes": 0.7183
+  },
+  "n_frequent_itemsets": 291,
+  "n_rules": 257,
+  "min_support": 0.05,
+  "min_confidence": 0.6,
+  "min_lift": 1.1,
+  "max_len": 3,
+  "has_plot": true,
+  "rules": [
+    {
+      "if": "Internships >= 5, Leadership_Experience = Yes",
+      "then": "Communication_Skills >= 10",
+      "support": 0.1587,
+      "confidence": 0.8378,
+      "lift": 2.774
+    },
+    {
+      "if": "Leadership_Experience = Yes, Projects_Completed >= 10",
+      "then": "Communication_Skills >= 10",
+      "support": 0.1311,
+      "confidence": 0.7639,
+      "lift": 2.529
+    },
+    {
+      "if": "CGPA >= 3.31, Leadership_Experience = Yes",
+      "then": "Communication_Skills >= 10",
+      "support": 0.0801,
+      "confidence": 0.7567,
+      "lift": 2.505
+    },
+    {
+      "if": "Communication_Skills >= 10, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.199,
+      "confidence": 0.9674,
+      "lift": 2.468
+    },
+    {
+      "if": "Leadership_Experience = Yes, Problem_Solving >= 8",
+      "then": "Communication_Skills >= 10",
+      "support": 0.1394,
+      "confidence": 0.7267,
+      "lift": 2.406
+    },
+    {
+      "if": "Leadership_Experience = Yes, Programming_Skill >= 8",
+      "then": "Communication_Skills >= 10",
+      "support": 0.1401,
+      "confidence": 0.7266,
+      "lift": 2.406
+    },
+    {
+      "if": "Hackathons >= 4, Leadership_Experience = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.1802,
+      "confidence": 0.9053,
+      "lift": 2.38
+    },
+    {
+      "if": "Internships >= 5, Teamwork >= 8",
+      "then": "Communication_Skills >= 10",
+      "support": 0.1314,
+      "confidence": 0.7008,
+      "lift": 2.32
+    },
+    {
+      "if": "Hackathons >= 4, Leadership_Experience = Yes",
+      "then": "Communication_Skills >= 10",
+      "support": 0.136,
+      "confidence": 0.6834,
+      "lift": 2.263
+    },
+    {
+      "if": "Communication_Skills >= 10, Hackathons >= 4",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.136,
+      "confidence": 0.8797,
+      "lift": 2.244
+    },
+    {
+      "if": "Certifications >= 3, Leadership_Experience = Yes",
+      "then": "Communication_Skills >= 10",
+      "support": 0.0746,
+      "confidence": 0.6694,
+      "lift": 2.216
+    },
+    {
+      "if": "GitHub_Profile = Yes, Leadership_Experience = Yes",
+      "then": "Communication_Skills >= 10",
+      "support": 0.217,
+      "confidence": 0.6636,
+      "lift": 2.197
+    },
+    {
+      "if": "Communication_Skills >= 10",
+      "then": "GitHub_Profile = Yes, Leadership_Experience = Yes",
+      "support": 0.217,
+      "confidence": 0.7184,
+      "lift": 2.197
+    },
+    {
+      "if": "Communication_Skills >= 10",
+      "then": "Leadership_Experience = Yes, Teamwork >= 8",
+      "support": 0.199,
+      "confidence": 0.6588,
+      "lift": 2.192
+    },
+    {
+      "if": "Leadership_Experience = Yes, Teamwork >= 8",
+      "then": "Communication_Skills >= 10",
+      "support": 0.199,
+      "confidence": 0.662,
+      "lift": 2.192
+    },
+    {
+      "if": "Leadership_Experience = Yes, Programming_Skill >= 8",
+      "then": "Teamwork >= 8",
+      "support": 0.1605,
+      "confidence": 0.8323,
+      "lift": 2.188
+    },
+    {
+      "if": "Communication_Skills >= 10, Hackathons >= 4",
+      "then": "Teamwork >= 8",
+      "support": 0.1282,
+      "confidence": 0.8289,
+      "lift": 2.179
+    },
+    {
+      "if": "Communication_Skills >= 10",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.2557,
+      "confidence": 0.8465,
+      "lift": 2.16
+    },
+    {
+      "if": "Leadership_Experience = Yes",
+      "then": "Communication_Skills >= 10",
+      "support": 0.2557,
+      "confidence": 0.6523,
+      "lift": 2.16
+    },
+    {
+      "if": "Communication_Skills >= 10, GitHub_Profile = Yes",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.217,
+      "confidence": 0.8465,
+      "lift": 2.16
+    },
+    {
+      "if": "Communication_Skills >= 10, Programming_Skill >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1401,
+      "confidence": 0.8464,
+      "lift": 2.16
+    },
+    {
+      "if": "Communication_Skills >= 10, Problem_Solving >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1394,
+      "confidence": 0.8452,
+      "lift": 2.156
+    },
+    {
+      "if": "Communication_Skills >= 10",
+      "then": "Leadership_Experience = Yes, LinkedIn_Profile = Yes",
+      "support": 0.1833,
+      "confidence": 0.607,
+      "lift": 2.155
+    },
+    {
+      "if": "Leadership_Experience = Yes, LinkedIn_Profile = Yes",
+      "then": "Communication_Skills >= 10",
+      "support": 0.1833,
+      "confidence": 0.6508,
+      "lift": 2.155
+    },
+    {
+      "if": "Communication_Skills >= 10, LinkedIn_Profile = Yes",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1833,
+      "confidence": 0.843,
+      "lift": 2.151
+    },
+    {
+      "if": "Certifications >= 3, Communication_Skills >= 10",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.0746,
+      "confidence": 0.8421,
+      "lift": 2.149
+    },
+    {
+      "if": "Communication_Skills >= 10, Projects_Completed >= 10",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1311,
+      "confidence": 0.8392,
+      "lift": 2.141
+    },
+    {
+      "if": "Leadership_Experience = Yes, Problem_Solving >= 8",
+      "then": "Teamwork >= 8",
+      "support": 0.1557,
+      "confidence": 0.8117,
+      "lift": 2.134
+    },
+    {
+      "if": "Projects_Completed >= 10, Teamwork >= 8",
+      "then": "Communication_Skills >= 10",
+      "support": 0.1102,
+      "confidence": 0.643,
+      "lift": 2.129
+    },
+    {
+      "if": "CGPA >= 3.31, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.1081,
+      "confidence": 0.8927,
+      "lift": 2.127
+    },
+    {
+      "if": "Leadership_Experience = Yes, Projects_Completed >= 10",
+      "then": "Teamwork >= 8",
+      "support": 0.1385,
+      "confidence": 0.8066,
+      "lift": 2.121
+    },
+    {
+      "if": "CGPA >= 3.31, Communication_Skills >= 10",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.0801,
+      "confidence": 0.827,
+      "lift": 2.11
+    },
+    {
+      "if": "CGPA >= 3.31, Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1439,
+      "confidence": 0.9117,
+      "lift": 2.088
+    },
+    {
+      "if": "Internships >= 5, Leadership_Experience = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.15,
+      "confidence": 0.7922,
+      "lift": 2.083
+    },
+    {
+      "if": "CGPA >= 3.31, Leadership_Experience = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.0838,
+      "confidence": 0.7918,
+      "lift": 2.082
+    },
+    {
+      "if": "Communication_Skills >= 10, Internships >= 5",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1587,
+      "confidence": 0.8122,
+      "lift": 2.072
+    },
+    {
+      "if": "Internships >= 5, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1979,
+      "confidence": 0.76,
+      "lift": 2.069
+    },
+    {
+      "if": "Projects_Completed >= 10, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1385,
+      "confidence": 0.8078,
+      "lift": 2.061
+    },
+    {
+      "if": "Problem_Solving >= 8, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1989,
+      "confidence": 0.8668,
+      "lift": 2.052
+    },
+    {
+      "if": "Communication_Skills >= 10, Leadership_Experience = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.199,
+      "confidence": 0.7783,
+      "lift": 2.046
+    },
+    {
+      "if": "GitHub_Profile = Yes, Leadership_Experience = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.2541,
+      "confidence": 0.777,
+      "lift": 2.043
+    },
+    {
+      "if": "Teamwork >= 8",
+      "then": "GitHub_Profile = Yes, Leadership_Experience = Yes",
+      "support": 0.2541,
+      "confidence": 0.668,
+      "lift": 2.043
+    },
+    {
+      "if": "Internships >= 5, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.15,
+      "confidence": 0.8001,
+      "lift": 2.041
+    },
+    {
+      "if": "CGPA >= 3.31, Teamwork >= 8",
+      "then": "Communication_Skills >= 10",
+      "support": 0.0663,
+      "confidence": 0.6157,
+      "lift": 2.039
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.2156,
+      "confidence": 0.7916,
+      "lift": 2.02
+    },
+    {
+      "if": "Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.3006,
+      "confidence": 0.7903,
+      "lift": 2.016
+    },
+    {
+      "if": "Leadership_Experience = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.3006,
+      "confidence": 0.7669,
+      "lift": 2.016
+    },
+    {
+      "if": "Leadership_Experience = Yes",
+      "then": "GitHub_Profile = Yes, Teamwork >= 8",
+      "support": 0.2541,
+      "confidence": 0.6482,
+      "lift": 2.016
+    },
+    {
+      "if": "GitHub_Profile = Yes, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.2541,
+      "confidence": 0.7903,
+      "lift": 2.016
+    },
+    {
+      "if": "Leadership_Experience = Yes, LinkedIn_Profile = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.2156,
+      "confidence": 0.7654,
+      "lift": 2.012
+    },
+    {
+      "if": "Certifications >= 3, Leadership_Experience = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.0853,
+      "confidence": 0.7652,
+      "lift": 2.012
+    },
+    {
+      "if": "Certifications >= 3, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.0853,
+      "confidence": 0.7886,
+      "lift": 2.012
+    },
+    {
+      "if": "Programming_Skill >= 8, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1605,
+      "confidence": 0.7881,
+      "lift": 2.011
+    },
+    {
+      "if": "Problem_Solving >= 8, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1557,
+      "confidence": 0.7874,
+      "lift": 2.009
+    },
+    {
+      "if": "CGPA >= 3.31, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.0838,
+      "confidence": 0.7789,
+      "lift": 1.987
+    },
+    {
+      "if": "CGPA >= 3.31, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1003,
+      "confidence": 0.8283,
+      "lift": 1.961
+    },
+    {
+      "if": "CGPA >= 3.31, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1035,
+      "confidence": 0.8549,
+      "lift": 1.957
+    },
+    {
+      "if": "Communication_Skills >= 10, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.1283,
+      "confidence": 0.8211,
+      "lift": 1.957
+    },
+    {
+      "if": "CGPA >= 3.31, Communication_Skills >= 10",
+      "then": "Internships >= 5",
+      "support": 0.0795,
+      "confidence": 0.8208,
+      "lift": 1.956
+    },
+    {
+      "if": "Hackathons >= 4, Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1877,
+      "confidence": 0.8248,
+      "lift": 1.952
+    },
+    {
+      "if": "Hackathons >= 4, Teamwork >= 8",
+      "then": "Leadership_Experience = Yes",
+      "support": 0.1802,
+      "confidence": 0.7567,
+      "lift": 1.931
+    },
+    {
+      "if": "Communication_Skills >= 10, Programming_Skill >= 8",
+      "then": "Teamwork >= 8",
+      "support": 0.121,
+      "confidence": 0.7312,
+      "lift": 1.923
+    },
+    {
+      "if": "Internships >= 5, Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.2102,
+      "confidence": 0.8108,
+      "lift": 1.919
+    },
+    {
+      "if": "Internships >= 5, Problem_Solving >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1827,
+      "confidence": 0.7049,
+      "lift": 1.919
+    },
+    {
+      "if": "Problem_Solving >= 8, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.1827,
+      "confidence": 0.7963,
+      "lift": 1.897
+    },
+    {
+      "if": "Hackathons >= 4, Internships >= 5",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1408,
+      "confidence": 0.6951,
+      "lift": 1.893
+    },
+    {
+      "if": "Hackathons >= 4, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.149,
+      "confidence": 0.7989,
+      "lift": 1.891
+    },
+    {
+      "if": "CGPA >= 3.31, Hackathons >= 4",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1004,
+      "confidence": 0.8225,
+      "lift": 1.883
+    },
+    {
+      "if": "Communication_Skills >= 10, Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1308,
+      "confidence": 0.793,
+      "lift": 1.877
+    },
+    {
+      "if": "Communication_Skills >= 10, Problem_Solving >= 8",
+      "then": "Teamwork >= 8",
+      "support": 0.1176,
+      "confidence": 0.713,
+      "lift": 1.875
+    },
+    {
+      "if": "Problem_Solving >= 8, Teamwork >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1565,
+      "confidence": 0.7912,
+      "lift": 1.873
+    },
+    {
+      "if": "Communication_Skills >= 10, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1133,
+      "confidence": 0.6843,
+      "lift": 1.863
+    },
+    {
+      "if": "Programming_Skill >= 8, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.1979,
+      "confidence": 0.7793,
+      "lift": 1.857
+    },
+    {
+      "if": "Internships >= 5, Teamwork >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1278,
+      "confidence": 0.6814,
+      "lift": 1.855
+    },
+    {
+      "if": "Communication_Skills >= 10, Projects_Completed >= 10",
+      "then": "Teamwork >= 8",
+      "support": 0.1102,
+      "confidence": 0.7054,
+      "lift": 1.855
+    },
+    {
+      "if": "Internships >= 5, Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.2102,
+      "confidence": 0.8074,
+      "lift": 1.849
+    },
+    {
+      "if": "CGPA >= 3.31, Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1224,
+      "confidence": 0.7752,
+      "lift": 1.847
+    },
+    {
+      "if": "CGPA >= 3.31, Internships >= 5",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1362,
+      "confidence": 0.8032,
+      "lift": 1.839
+    },
+    {
+      "if": "Programming_Skill >= 8, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.1504,
+      "confidence": 0.7385,
+      "lift": 1.833
+    },
+    {
+      "if": "CGPA >= 3.31, Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1439,
+      "confidence": 0.7737,
+      "lift": 1.831
+    },
+    {
+      "if": "GitHub_Profile = Yes, Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.3006,
+      "confidence": 0.7728,
+      "lift": 1.829
+    },
+    {
+      "if": "Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes, Problem_Solving >= 8",
+      "support": 0.3006,
+      "confidence": 0.7116,
+      "lift": 1.829
+    },
+    {
+      "if": "Leadership_Experience = Yes, Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.148,
+      "confidence": 0.7716,
+      "lift": 1.826
+    },
+    {
+      "if": "CGPA >= 3.31, Teamwork >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.0858,
+      "confidence": 0.7976,
+      "lift": 1.826
+    },
+    {
+      "if": "Certifications >= 3, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.0837,
+      "confidence": 0.7649,
+      "lift": 1.823
+    },
+    {
+      "if": "CGPA >= 3.31, Hackathons >= 4",
+      "then": "Programming_Skill >= 8",
+      "support": 0.094,
+      "confidence": 0.7696,
+      "lift": 1.822
+    },
+    {
+      "if": "Internships >= 5, Leadership_Experience = Yes",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1266,
+      "confidence": 0.6685,
+      "lift": 1.82
+    },
+    {
+      "if": "Communication_Skills >= 10, Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.126,
+      "confidence": 0.7613,
+      "lift": 1.814
+    },
+    {
+      "if": "Communication_Skills >= 10, GitHub_Profile = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.1768,
+      "confidence": 0.6896,
+      "lift": 1.813
+    },
+    {
+      "if": "Certifications >= 3, Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1018,
+      "confidence": 0.7906,
+      "lift": 1.81
+    },
+    {
+      "if": "Communication_Skills >= 10, Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1308,
+      "confidence": 0.7903,
+      "lift": 1.81
+    },
+    {
+      "if": "Projects_Completed >= 10",
+      "then": "GitHub_Profile = Yes, Internships >= 5",
+      "support": 0.2388,
+      "confidence": 0.6501,
+      "lift": 1.8
+    },
+    {
+      "if": "GitHub_Profile = Yes, Internships >= 5",
+      "then": "Projects_Completed >= 10",
+      "support": 0.2388,
+      "confidence": 0.6611,
+      "lift": 1.8
+    },
+    {
+      "if": "Hackathons >= 4, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.1408,
+      "confidence": 0.7549,
+      "lift": 1.799
+    },
+    {
+      "if": "CGPA >= 3.31, Communication_Skills >= 10",
+      "then": "Teamwork >= 8",
+      "support": 0.0663,
+      "confidence": 0.6841,
+      "lift": 1.799
+    },
+    {
+      "if": "Communication_Skills >= 10, Problem_Solving >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1242,
+      "confidence": 0.753,
+      "lift": 1.794
+    },
+    {
+      "if": "Programming_Skill >= 8, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1989,
+      "confidence": 0.7835,
+      "lift": 1.794
+    },
+    {
+      "if": "CGPA >= 3.31, Communication_Skills >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.0759,
+      "confidence": 0.7834,
+      "lift": 1.794
+    },
+    {
+      "if": "CGPA >= 3.31, GitHub_Profile = Yes",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1638,
+      "confidence": 0.7827,
+      "lift": 1.792
+    },
+    {
+      "if": "Certifications >= 3, Communication_Skills >= 10",
+      "then": "Teamwork >= 8",
+      "support": 0.0604,
+      "confidence": 0.6816,
+      "lift": 1.792
+    },
+    {
+      "if": "Communication_Skills >= 10",
+      "then": "Teamwork >= 8",
+      "support": 0.2057,
+      "confidence": 0.681,
+      "lift": 1.791
+    },
+    {
+      "if": "Hackathons >= 4, Internships >= 5",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1532,
+      "confidence": 0.7563,
+      "lift": 1.79
+    },
+    {
+      "if": "Communication_Skills >= 10, Internships >= 5",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1283,
+      "confidence": 0.6568,
+      "lift": 1.788
+    },
+    {
+      "if": "Communication_Skills >= 10, LinkedIn_Profile = Yes",
+      "then": "Teamwork >= 8",
+      "support": 0.1473,
+      "confidence": 0.6772,
+      "lift": 1.781
+    },
+    {
+      "if": "Hackathons >= 4, Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1877,
+      "confidence": 0.7763,
+      "lift": 1.777
+    },
+    {
+      "if": "Projects_Completed >= 10, Teamwork >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1278,
+      "confidence": 0.7453,
+      "lift": 1.776
+    },
+    {
+      "if": "Communication_Skills >= 10, Internships >= 5",
+      "then": "Teamwork >= 8",
+      "support": 0.1314,
+      "confidence": 0.6727,
+      "lift": 1.769
+    },
+    {
+      "if": "CGPA >= 3.31, Leadership_Experience = Yes",
+      "then": "Problem_Solving >= 8",
+      "support": 0.0817,
+      "confidence": 0.7722,
+      "lift": 1.768
+    },
+    {
+      "if": "Certifications >= 3, Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1018,
+      "confidence": 0.7454,
+      "lift": 1.764
+    },
+    {
+      "if": "Problem_Solving >= 8, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.1405,
+      "confidence": 0.7106,
+      "lift": 1.764
+    },
+    {
+      "if": "Projects_Completed >= 10, Teamwork >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1275,
+      "confidence": 0.7437,
+      "lift": 1.76
+    },
+    {
+      "if": "Programming_Skill >= 8, Teamwork >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1565,
+      "confidence": 0.7683,
+      "lift": 1.759
+    },
+    {
+      "if": "Leadership_Experience = Yes, Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.148,
+      "confidence": 0.7677,
+      "lift": 1.758
+    },
+    {
+      "if": "Leadership_Experience = Yes, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.1266,
+      "confidence": 0.7374,
+      "lift": 1.757
+    },
+    {
+      "if": "Internships >= 5, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1979,
+      "confidence": 0.7398,
+      "lift": 1.751
+    },
+    {
+      "if": "GitHub_Profile = Yes, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.2388,
+      "confidence": 0.7323,
+      "lift": 1.745
+    },
+    {
+      "if": "CGPA >= 3.31, Problem_Solving >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1362,
+      "confidence": 0.7321,
+      "lift": 1.745
+    },
+    {
+      "if": "CGPA >= 3.31, Internships >= 5",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1081,
+      "confidence": 0.6377,
+      "lift": 1.736
+    },
+    {
+      "if": "GitHub_Profile = Yes, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.2391,
+      "confidence": 0.7332,
+      "lift": 1.735
+    },
+    {
+      "if": "Internships >= 5",
+      "then": "Projects_Completed >= 10",
+      "support": 0.2675,
+      "confidence": 0.6374,
+      "lift": 1.735
+    },
+    {
+      "if": "Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.2675,
+      "confidence": 0.7282,
+      "lift": 1.735
+    },
+    {
+      "if": "Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.32,
+      "confidence": 0.7576,
+      "lift": 1.735
+    },
+    {
+      "if": "Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.32,
+      "confidence": 0.7328,
+      "lift": 1.735
+    },
+    {
+      "if": "GitHub_Profile = Yes, Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.3006,
+      "confidence": 0.7575,
+      "lift": 1.735
+    },
+    {
+      "if": "Problem_Solving >= 8",
+      "then": "GitHub_Profile = Yes, Programming_Skill >= 8",
+      "support": 0.3006,
+      "confidence": 0.6884,
+      "lift": 1.735
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Projects_Completed >= 10",
+      "then": "Internships >= 5",
+      "support": 0.1918,
+      "confidence": 0.7274,
+      "lift": 1.733
+    },
+    {
+      "if": "CGPA >= 3.31, Teamwork >= 8",
+      "then": "Internships >= 5",
+      "support": 0.0782,
+      "confidence": 0.7268,
+      "lift": 1.732
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Programming_Skill >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.2286,
+      "confidence": 0.7562,
+      "lift": 1.732
+    },
+    {
+      "if": "CGPA >= 3.31, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1003,
+      "confidence": 0.6355,
+      "lift": 1.73
+    },
+    {
+      "if": "Internships >= 5, LinkedIn_Profile = Yes",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1918,
+      "confidence": 0.6352,
+      "lift": 1.73
+    },
+    {
+      "if": "Certifications >= 3, Internships >= 5",
+      "then": "Projects_Completed >= 10",
+      "support": 0.0837,
+      "confidence": 0.6351,
+      "lift": 1.729
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Problem_Solving >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.2286,
+      "confidence": 0.7302,
+      "lift": 1.728
+    },
+    {
+      "if": "CGPA >= 3.31, Leadership_Experience = Yes",
+      "then": "Internships >= 5",
+      "support": 0.0767,
+      "confidence": 0.7249,
+      "lift": 1.727
+    },
+    {
+      "if": "CGPA >= 3.31, Hackathons >= 4",
+      "then": "Internships >= 5",
+      "support": 0.0881,
+      "confidence": 0.7214,
+      "lift": 1.719
+    },
+    {
+      "if": "Leadership_Experience = Yes, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1218,
+      "confidence": 0.6314,
+      "lift": 1.719
+    },
+    {
+      "if": "CGPA >= 3.31, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.0744,
+      "confidence": 0.6913,
+      "lift": 1.716
+    },
+    {
+      "if": "Communication_Skills >= 10, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1133,
+      "confidence": 0.7249,
+      "lift": 1.716
+    },
+    {
+      "if": "CGPA >= 3.31, Certifications >= 3",
+      "then": "Problem_Solving >= 8",
+      "support": 0.068,
+      "confidence": 0.7488,
+      "lift": 1.715
+    },
+    {
+      "if": "Certifications >= 3, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.0792,
+      "confidence": 0.7239,
+      "lift": 1.714
+    },
+    {
+      "if": "CGPA >= 3.31, Internships >= 5",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1224,
+      "confidence": 0.7218,
+      "lift": 1.709
+    },
+    {
+      "if": "Projects_Completed >= 10, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.1177,
+      "confidence": 0.6867,
+      "lift": 1.705
+    },
+    {
+      "if": "Programming_Skill >= 8, Teamwork >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1275,
+      "confidence": 0.6259,
+      "lift": 1.704
+    },
+    {
+      "if": "CGPA >= 3.31, Teamwork >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.0774,
+      "confidence": 0.7192,
+      "lift": 1.702
+    },
+    {
+      "if": "CGPA >= 3.31",
+      "then": "Problem_Solving >= 8",
+      "support": 0.186,
+      "confidence": 0.7425,
+      "lift": 1.7
+    },
+    {
+      "if": "Communication_Skills >= 10, Problem_Solving >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.103,
+      "confidence": 0.6243,
+      "lift": 1.7
+    },
+    {
+      "if": "CGPA >= 3.31, LinkedIn_Profile = Yes",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1338,
+      "confidence": 0.741,
+      "lift": 1.697
+    },
+    {
+      "if": "Problem_Solving >= 8, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1989,
+      "confidence": 0.6215,
+      "lift": 1.692
+    },
+    {
+      "if": "CGPA >= 3.31",
+      "then": "GitHub_Profile = Yes, Problem_Solving >= 8",
+      "support": 0.1638,
+      "confidence": 0.6537,
+      "lift": 1.68
+    },
+    {
+      "if": "Leadership_Experience = Yes, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1218,
+      "confidence": 0.7092,
+      "lift": 1.679
+    },
+    {
+      "if": "Hackathons >= 4, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.149,
+      "confidence": 0.6163,
+      "lift": 1.678
+    },
+    {
+      "if": "Internships >= 5, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.1267,
+      "confidence": 0.6756,
+      "lift": 1.677
+    },
+    {
+      "if": "Certifications >= 3, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.0792,
+      "confidence": 0.615,
+      "lift": 1.675
+    },
+    {
+      "if": "CGPA >= 3.31, Communication_Skills >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.0683,
+      "confidence": 0.7053,
+      "lift": 1.67
+    },
+    {
+      "if": "CGPA >= 3.31, GitHub_Profile = Yes",
+      "then": "Internships >= 5",
+      "support": 0.1464,
+      "confidence": 0.6996,
+      "lift": 1.667
+    },
+    {
+      "if": "CGPA >= 3.31, GitHub_Profile = Yes",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1473,
+      "confidence": 0.7039,
+      "lift": 1.666
+    },
+    {
+      "if": "Hackathons >= 4, Projects_Completed >= 10",
+      "then": "Teamwork >= 8",
+      "support": 0.1177,
+      "confidence": 0.6311,
+      "lift": 1.659
+    },
+    {
+      "if": "CGPA >= 3.31, Certifications >= 3",
+      "then": "Internships >= 5",
+      "support": 0.0628,
+      "confidence": 0.6907,
+      "lift": 1.646
+    },
+    {
+      "if": "Hackathons >= 4, Internships >= 5",
+      "then": "Teamwork >= 8",
+      "support": 0.1267,
+      "confidence": 0.6253,
+      "lift": 1.644
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.1822,
+      "confidence": 0.6026,
+      "lift": 1.641
+    },
+    {
+      "if": "GitHub_Profile = Yes, Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.2391,
+      "confidence": 0.6024,
+      "lift": 1.64
+    },
+    {
+      "if": "Projects_Completed >= 10",
+      "then": "GitHub_Profile = Yes, Programming_Skill >= 8",
+      "support": 0.2391,
+      "confidence": 0.6509,
+      "lift": 1.64
+    },
+    {
+      "if": "Certifications >= 3, Communication_Skills >= 10",
+      "then": "Internships >= 5",
+      "support": 0.0609,
+      "confidence": 0.6874,
+      "lift": 1.638
+    },
+    {
+      "if": "Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.2539,
+      "confidence": 0.6912,
+      "lift": 1.636
+    },
+    {
+      "if": "Programming_Skill >= 8",
+      "then": "Projects_Completed >= 10",
+      "support": 0.2539,
+      "confidence": 0.601,
+      "lift": 1.636
+    },
+    {
+      "if": "Hackathons >= 4, Programming_Skill >= 8",
+      "then": "Teamwork >= 8",
+      "support": 0.1504,
+      "confidence": 0.622,
+      "lift": 1.635
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Projects_Completed >= 10",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1822,
+      "confidence": 0.6909,
+      "lift": 1.635
+    },
+    {
+      "if": "Internships >= 5, Teamwork >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1295,
+      "confidence": 0.6909,
+      "lift": 1.635
+    },
+    {
+      "if": "Communication_Skills >= 10, Hackathons >= 4",
+      "then": "Internships >= 5",
+      "support": 0.1061,
+      "confidence": 0.6859,
+      "lift": 1.635
+    },
+    {
+      "if": "Hackathons >= 4, Problem_Solving >= 8",
+      "then": "Teamwork >= 8",
+      "support": 0.1405,
+      "confidence": 0.6175,
+      "lift": 1.624
+    },
+    {
+      "if": "CGPA >= 3.31, Leadership_Experience = Yes",
+      "then": "Programming_Skill >= 8",
+      "support": 0.0724,
+      "confidence": 0.6843,
+      "lift": 1.62
+    },
+    {
+      "if": "CGPA >= 3.31, LinkedIn_Profile = Yes",
+      "then": "Internships >= 5",
+      "support": 0.1225,
+      "confidence": 0.6782,
+      "lift": 1.616
+    },
+    {
+      "if": "CGPA >= 3.31",
+      "then": "Internships >= 5",
+      "support": 0.1695,
+      "confidence": 0.6767,
+      "lift": 1.613
+    },
+    {
+      "if": "Leadership_Experience = Yes, Programming_Skill >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.1252,
+      "confidence": 0.6491,
+      "lift": 1.611
+    },
+    {
+      "if": "Hackathons >= 4, Internships >= 5",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1424,
+      "confidence": 0.7028,
+      "lift": 1.609
+    },
+    {
+      "if": "Communication_Skills >= 10, Hackathons >= 4",
+      "then": "Programming_Skill >= 8",
+      "support": 0.105,
+      "confidence": 0.6791,
+      "lift": 1.607
+    },
+    {
+      "if": "CGPA >= 3.31, Hackathons >= 4",
+      "then": "Teamwork >= 8",
+      "support": 0.0744,
+      "confidence": 0.6092,
+      "lift": 1.602
+    },
+    {
+      "if": "GitHub_Profile = Yes, Internships >= 5",
+      "then": "Programming_Skill >= 8",
+      "support": 0.2442,
+      "confidence": 0.6762,
+      "lift": 1.601
+    },
+    {
+      "if": "Hackathons >= 4, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1301,
+      "confidence": 0.6972,
+      "lift": 1.596
+    },
+    {
+      "if": "GitHub_Profile = Yes, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.2066,
+      "confidence": 0.6426,
+      "lift": 1.595
+    },
+    {
+      "if": "Certifications >= 3, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.069,
+      "confidence": 0.6378,
+      "lift": 1.583
+    },
+    {
+      "if": "Communication_Skills >= 10, GitHub_Profile = Yes",
+      "then": "Internships >= 5",
+      "support": 0.1701,
+      "confidence": 0.6635,
+      "lift": 1.581
+    },
+    {
+      "if": "Communication_Skills >= 10, Programming_Skill >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.105,
+      "confidence": 0.6343,
+      "lift": 1.575
+    },
+    {
+      "if": "Problem_Solving >= 8, Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.2102,
+      "confidence": 0.6568,
+      "lift": 1.565
+    },
+    {
+      "if": "Internships >= 5, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1827,
+      "confidence": 0.6832,
+      "lift": 1.564
+    },
+    {
+      "if": "Certifications >= 3, Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.0842,
+      "confidence": 0.6542,
+      "lift": 1.559
+    },
+    {
+      "if": "Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.2381,
+      "confidence": 0.6261,
+      "lift": 1.554
+    },
+    {
+      "if": "GitHub_Profile = Yes, Hackathons >= 4",
+      "then": "Programming_Skill >= 8",
+      "support": 0.2275,
+      "confidence": 0.6553,
+      "lift": 1.551
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.1701,
+      "confidence": 0.6244,
+      "lift": 1.55
+    },
+    {
+      "if": "Certifications >= 3, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.074,
+      "confidence": 0.6765,
+      "lift": 1.549
+    },
+    {
+      "if": "Internships >= 5, Leadership_Experience = Yes",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1239,
+      "confidence": 0.6543,
+      "lift": 1.549
+    },
+    {
+      "if": "Communication_Skills >= 10, Teamwork >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.1282,
+      "confidence": 0.6231,
+      "lift": 1.547
+    },
+    {
+      "if": "Communication_Skills >= 10",
+      "then": "Internships >= 5",
+      "support": 0.1953,
+      "confidence": 0.6468,
+      "lift": 1.541
+    },
+    {
+      "if": "Communication_Skills >= 10, LinkedIn_Profile = Yes",
+      "then": "Internships >= 5",
+      "support": 0.1405,
+      "confidence": 0.6459,
+      "lift": 1.539
+    },
+    {
+      "if": "Leadership_Experience = Yes, Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1239,
+      "confidence": 0.6426,
+      "lift": 1.531
+    },
+    {
+      "if": "Communication_Skills >= 10, Internships >= 5",
+      "then": "Programming_Skill >= 8",
+      "support": 0.126,
+      "confidence": 0.6451,
+      "lift": 1.527
+    },
+    {
+      "if": "Internships >= 5, Teamwork >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1249,
+      "confidence": 0.6662,
+      "lift": 1.526
+    },
+    {
+      "if": "Communication_Skills >= 10, Teamwork >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1314,
+      "confidence": 0.6389,
+      "lift": 1.522
+    },
+    {
+      "if": "Projects_Completed >= 10, Teamwork >= 8",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1135,
+      "confidence": 0.662,
+      "lift": 1.516
+    },
+    {
+      "if": "Programming_Skill >= 8, Teamwork >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1295,
+      "confidence": 0.6361,
+      "lift": 1.516
+    },
+    {
+      "if": "Certifications >= 3, Internships >= 5",
+      "then": "Programming_Skill >= 8",
+      "support": 0.0842,
+      "confidence": 0.6394,
+      "lift": 1.513
+    },
+    {
+      "if": "Hackathons >= 4, Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1532,
+      "confidence": 0.6337,
+      "lift": 1.51
+    },
+    {
+      "if": "Leadership_Experience = Yes, Problem_Solving >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1215,
+      "confidence": 0.6335,
+      "lift": 1.51
+    },
+    {
+      "if": "Communication_Skills >= 10, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.103,
+      "confidence": 0.659,
+      "lift": 1.509
+    },
+    {
+      "if": "Certifications >= 3, Hackathons >= 4",
+      "then": "Programming_Skill >= 8",
+      "support": 0.0749,
+      "confidence": 0.6368,
+      "lift": 1.507
+    },
+    {
+      "if": "Problem_Solving >= 8, Teamwork >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1249,
+      "confidence": 0.6316,
+      "lift": 1.505
+    },
+    {
+      "if": "Leadership_Experience = Yes, Problem_Solving >= 8",
+      "then": "Hackathons >= 4",
+      "support": 0.1163,
+      "confidence": 0.6062,
+      "lift": 1.505
+    },
+    {
+      "if": "CGPA >= 3.31, Certifications >= 3",
+      "then": "Programming_Skill >= 8",
+      "support": 0.0577,
+      "confidence": 0.6348,
+      "lift": 1.503
+    },
+    {
+      "if": "Certifications >= 3, Problem_Solving >= 8",
+      "then": "Internships >= 5",
+      "support": 0.0859,
+      "confidence": 0.6293,
+      "lift": 1.5
+    },
+    {
+      "if": "Hackathons >= 4, Teamwork >= 8",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1504,
+      "confidence": 0.6316,
+      "lift": 1.495
+    },
+    {
+      "if": "Certifications >= 3, Internships >= 5",
+      "then": "Problem_Solving >= 8",
+      "support": 0.0859,
+      "confidence": 0.6523,
+      "lift": 1.494
+    },
+    {
+      "if": "CGPA >= 3.31",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1579,
+      "confidence": 0.6301,
+      "lift": 1.491
+    },
+    {
+      "if": "Hackathons >= 4, Problem_Solving >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1424,
+      "confidence": 0.6256,
+      "lift": 1.491
+    },
+    {
+      "if": "Hackathons >= 4, Leadership_Experience = Yes",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1252,
+      "confidence": 0.629,
+      "lift": 1.489
+    },
+    {
+      "if": "CGPA >= 3.31, LinkedIn_Profile = Yes",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1133,
+      "confidence": 0.6274,
+      "lift": 1.485
+    },
+    {
+      "if": "GitHub_Profile = Yes, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.211,
+      "confidence": 0.6471,
+      "lift": 1.482
+    },
+    {
+      "if": "GitHub_Profile = Yes, Internships >= 5",
+      "then": "Problem_Solving >= 8",
+      "support": 0.2337,
+      "confidence": 0.647,
+      "lift": 1.482
+    },
+    {
+      "if": "Communication_Skills >= 10, Leadership_Experience = Yes",
+      "then": "Internships >= 5",
+      "support": 0.1587,
+      "confidence": 0.6206,
+      "lift": 1.479
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.1872,
+      "confidence": 0.6193,
+      "lift": 1.476
+    },
+    {
+      "if": "Internships >= 5, Leadership_Experience = Yes",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1215,
+      "confidence": 0.6418,
+      "lift": 1.47
+    },
+    {
+      "if": "Internships >= 5",
+      "then": "Programming_Skill >= 8",
+      "support": 0.2603,
+      "confidence": 0.6204,
+      "lift": 1.469
+    },
+    {
+      "if": "Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.2603,
+      "confidence": 0.6162,
+      "lift": 1.469
+    },
+    {
+      "if": "Internships >= 5, LinkedIn_Profile = Yes",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1872,
+      "confidence": 0.6201,
+      "lift": 1.468
+    },
+    {
+      "if": "GitHub_Profile = Yes, Programming_Skill >= 8",
+      "then": "Internships >= 5",
+      "support": 0.2442,
+      "confidence": 0.6154,
+      "lift": 1.467
+    },
+    {
+      "if": "Leadership_Experience = Yes, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1096,
+      "confidence": 0.6384,
+      "lift": 1.462
+    },
+    {
+      "if": "Communication_Skills >= 10, Internships >= 5",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1242,
+      "confidence": 0.6359,
+      "lift": 1.456
+    },
+    {
+      "if": "Communication_Skills >= 10, Hackathons >= 4",
+      "then": "Problem_Solving >= 8",
+      "support": 0.098,
+      "confidence": 0.6337,
+      "lift": 1.451
+    },
+    {
+      "if": "Communication_Skills >= 10, GitHub_Profile = Yes",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1555,
+      "confidence": 0.6067,
+      "lift": 1.436
+    },
+    {
+      "if": "GitHub_Profile = Yes, Problem_Solving >= 8",
+      "then": "Internships >= 5",
+      "support": 0.2337,
+      "confidence": 0.6007,
+      "lift": 1.431
+    },
+    {
+      "if": "Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.2295,
+      "confidence": 0.6249,
+      "lift": 1.431
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Projects_Completed >= 10",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1644,
+      "confidence": 0.6236,
+      "lift": 1.428
+    },
+    {
+      "if": "Hackathons >= 4",
+      "then": "Programming_Skill >= 8",
+      "support": 0.2418,
+      "confidence": 0.6002,
+      "lift": 1.421
+    },
+    {
+      "if": "Hackathons >= 4, LinkedIn_Profile = Yes",
+      "then": "Programming_Skill >= 8",
+      "support": 0.1731,
+      "confidence": 0.6001,
+      "lift": 1.42
+    },
+    {
+      "if": "Internships >= 5",
+      "then": "Problem_Solving >= 8",
+      "support": 0.2592,
+      "confidence": 0.6178,
+      "lift": 1.415
+    },
+    {
+      "if": "Internships >= 5, LinkedIn_Profile = Yes",
+      "then": "Problem_Solving >= 8",
+      "support": 0.1862,
+      "confidence": 0.6168,
+      "lift": 1.412
+    },
+    {
+      "if": "Certifications >= 3, Hackathons >= 4",
+      "then": "Problem_Solving >= 8",
+      "support": 0.0723,
+      "confidence": 0.6144,
+      "lift": 1.407
+    },
+    {
+      "if": "Programming_Skill >= 8, Projects_Completed >= 10",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.2391,
+      "confidence": 0.9416,
+      "lift": 1.157
+    },
+    {
+      "if": "Hackathons >= 4, Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.2275,
+      "confidence": 0.9409,
+      "lift": 1.157
+    },
+    {
+      "if": "Communication_Skills >= 10, Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1555,
+      "confidence": 0.9395,
+      "lift": 1.155
+    },
+    {
+      "if": "Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.3968,
+      "confidence": 0.9394,
+      "lift": 1.155
+    },
+    {
+      "if": "Problem_Solving >= 8, Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.3006,
+      "confidence": 0.9393,
+      "lift": 1.155
+    },
+    {
+      "if": "Leadership_Experience = Yes, Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.181,
+      "confidence": 0.9387,
+      "lift": 1.154
+    },
+    {
+      "if": "LinkedIn_Profile = Yes, Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.2838,
+      "confidence": 0.9387,
+      "lift": 1.154
+    },
+    {
+      "if": "Certifications >= 3, Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1208,
+      "confidence": 0.9386,
+      "lift": 1.154
+    },
+    {
+      "if": "Programming_Skill >= 8, Teamwork >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1911,
+      "confidence": 0.9382,
+      "lift": 1.153
+    },
+    {
+      "if": "Internships >= 5, Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.2442,
+      "confidence": 0.9381,
+      "lift": 1.153
+    },
+    {
+      "if": "Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes, LinkedIn_Profile = Yes",
+      "support": 0.2838,
+      "confidence": 0.6718,
+      "lift": 1.15
+    },
+    {
+      "if": "CGPA >= 3.31, Programming_Skill >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1473,
+      "confidence": 0.9331,
+      "lift": 1.147
+    },
+    {
+      "if": "Problem_Solving >= 8, Projects_Completed >= 10",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.211,
+      "confidence": 0.9193,
+      "lift": 1.13
+    },
+    {
+      "if": "Hackathons >= 4, Projects_Completed >= 10",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1694,
+      "confidence": 0.9081,
+      "lift": 1.116
+    },
+    {
+      "if": "Hackathons >= 4, Problem_Solving >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.2065,
+      "confidence": 0.9072,
+      "lift": 1.115
+    },
+    {
+      "if": "Communication_Skills >= 10, Problem_Solving >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1488,
+      "confidence": 0.902,
+      "lift": 1.109
+    },
+    {
+      "if": "Internships >= 5, Problem_Solving >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.2337,
+      "confidence": 0.9013,
+      "lift": 1.108
+    },
+    {
+      "if": "Problem_Solving >= 8, Teamwork >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1783,
+      "confidence": 0.9013,
+      "lift": 1.108
+    },
+    {
+      "if": "Leadership_Experience = Yes, Problem_Solving >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1723,
+      "confidence": 0.8979,
+      "lift": 1.104
+    },
+    {
+      "if": "CGPA >= 3.31, Projects_Completed >= 10",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1086,
+      "confidence": 0.8968,
+      "lift": 1.102
+    },
+    {
+      "if": "Projects_Completed >= 10, Teamwork >= 8",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.1536,
+      "confidence": 0.8962,
+      "lift": 1.101
+    },
+    {
+      "if": "Communication_Skills >= 10, Projects_Completed >= 10",
+      "then": "GitHub_Profile = Yes",
+      "support": 0.14,
+      "confidence": 0.8961,
+      "lift": 1.101
+    }
+  ],
+  "itemsets": [
+    {
+      "itemset": "GitHub_Profile = Yes, LinkedIn_Profile = Yes",
+      "size": 2,
+      "support": 0.5839
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Programming_Skill >= 8",
+      "size": 2,
+      "support": 0.3968
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Problem_Solving >= 8",
+      "size": 2,
+      "support": 0.389
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Internships >= 5",
+      "size": 2,
+      "support": 0.3611
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Hackathons >= 4",
+      "size": 2,
+      "support": 0.3472
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Leadership_Experience = Yes",
+      "size": 2,
+      "support": 0.327
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Projects_Completed >= 10",
+      "size": 2,
+      "support": 0.3261
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Teamwork >= 8",
+      "size": 2,
+      "support": 0.3215
+    },
+    {
+      "itemset": "Problem_Solving >= 8, Programming_Skill >= 8",
+      "size": 2,
+      "support": 0.32
+    },
+    {
+      "itemset": "LinkedIn_Profile = Yes, Problem_Solving >= 8",
+      "size": 2,
+      "support": 0.3131
+    },
+    {
+      "itemset": "LinkedIn_Profile = Yes, Programming_Skill >= 8",
+      "size": 2,
+      "support": 0.3023
+    },
+    {
+      "itemset": "Internships >= 5, LinkedIn_Profile = Yes",
+      "size": 2,
+      "support": 0.3019
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Problem_Solving >= 8, Programming_Skill >= 8",
+      "size": 3,
+      "support": 0.3006
+    },
+    {
+      "itemset": "Leadership_Experience = Yes, Teamwork >= 8",
+      "size": 2,
+      "support": 0.3006
+    },
+    {
+      "itemset": "Hackathons >= 4, LinkedIn_Profile = Yes",
+      "size": 2,
+      "support": 0.2884
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, LinkedIn_Profile = Yes, Programming_Skill >= 8",
+      "size": 3,
+      "support": 0.2838
+    },
+    {
+      "itemset": "Leadership_Experience = Yes, LinkedIn_Profile = Yes",
+      "size": 2,
+      "support": 0.2817
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, LinkedIn_Profile = Yes, Problem_Solving >= 8",
+      "size": 3,
+      "support": 0.2786
+    },
+    {
+      "itemset": "LinkedIn_Profile = Yes, Teamwork >= 8",
+      "size": 2,
+      "support": 0.2724
+    },
+    {
+      "itemset": "Internships >= 5, Projects_Completed >= 10",
+      "size": 2,
+      "support": 0.2675
+    },
+    {
+      "itemset": "LinkedIn_Profile = Yes, Projects_Completed >= 10",
+      "size": 2,
+      "support": 0.2637
+    },
+    {
+      "itemset": "Internships >= 5, Programming_Skill >= 8",
+      "size": 2,
+      "support": 0.2603
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Internships >= 5, LinkedIn_Profile = Yes",
+      "size": 3,
+      "support": 0.2596
+    },
+    {
+      "itemset": "Internships >= 5, Problem_Solving >= 8",
+      "size": 2,
+      "support": 0.2592
+    },
+    {
+      "itemset": "Communication_Skills >= 10, GitHub_Profile = Yes",
+      "size": 2,
+      "support": 0.2563
+    },
+    {
+      "itemset": "Communication_Skills >= 10, Leadership_Experience = Yes",
+      "size": 2,
+      "support": 0.2557
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Leadership_Experience = Yes, Teamwork >= 8",
+      "size": 3,
+      "support": 0.2541
+    },
+    {
+      "itemset": "Programming_Skill >= 8, Projects_Completed >= 10",
+      "size": 2,
+      "support": 0.2539
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Hackathons >= 4, LinkedIn_Profile = Yes",
+      "size": 3,
+      "support": 0.2491
+    },
+    {
+      "itemset": "GitHub_Profile = Yes, Internships >= 5, Programming_Skill >= 8",
+      "size": 3,
+      "support": 0.2442
+    }
+  ]
+}
